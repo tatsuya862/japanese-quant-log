@@ -1,53 +1,33 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "lives": [
+    {
+      "title": "【AI】男子必見_20代スキンケア市場はコロナ以降1.8倍_美容業界のAI導入成功事例",
+      "url": "https://www.youtube.com/watch?v=7SUF8cFmtlA",
+      "published": "2026-11-28T17:10:03+00:00"
+    },
+    {
+      "title": "【AI】運送業×AI_活用事例と20代会社員が今すぐやめるべきこと_雑談多め",
+      "url": "https://www.youtube.com/watch?v=eOrmqlmogF4",
+      "published": "2026-11-28T04:46:42+00:00"
+    },
     {
       "title": "【AI】普通の人と変わり者、個性が生む成功と失敗／標準的な回答の価値低下／雑談多め",
       "url": "https://www.youtube.com/watch?v=__WLpP9AJ6U",
       "published": "2026-11-23T13:35:52+00:00"
-    },
-    {
-      "title": "【AI】明日AIが使えなくなる現実的シナリオ／TatsuyaのLINEスタンプ公開案内",
-      "url": "https://www.youtube.com/watch?v=vHMKvdhIEgo",
-      "published": "2026-11-22T14:49:42+00:00"
-    },
-    {
-      "title": "【AI】20代必見／AI導入促進にブレーキを掛ける人間心理と導入の説得",
-      "url": "https://www.youtube.com/watch?v=9EhvSIgVzFs",
-      "published": "2026-11-21T12:44:10+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
     {
-      "title": "AIに意識？ アンソロピックがIPOで投資家に示した奇妙なリスク",
-      "url": "https://www.technologyreview.jp/s/395176/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "source": "MIT Technology Review 日本版",
+      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "url": "https://www.infoq.com/news/2026/11/google-long-context-training/",
+      "source": "InfoQ",
       "major": true,
       "official": false,
-      "topic": "個性・判断力",
-      "reason": "AIに任せる判断と、人が手元に残す判断を考える材料。",
-      "published": "2026-11-24T21:32:52+00:00"
-    },
-    {
-      "title": "Signal Moves to Block AI Agents",
-      "url": "https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents",
-      "source": "EFF",
-      "major": false,
-      "official": false,
-      "topic": "AI規制・利用制限",
-      "reason": "AIを使える条件や、使い方にかかる制約を確認する材料。",
-      "published": "2026-11-24T19:43:49+00:00"
-    },
-    {
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "source": "AWS",
-      "major": true,
-      "official": true,
-      "topic": "AI規制・利用制限",
-      "reason": "AIを使える条件や、使い方にかかる制約を確認する材料。",
-      "published": "2026-11-24T05:01:14+00:00"
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-11-28T16:00:00+00:00"
     },
     {
       "title": "全府省庁の約18万人の政府職員を対象としたガバメントAI 源内の大規模実証を開始します",
@@ -60,14 +40,24 @@
       "published": "2026-11-27T06:00:00+00:00"
     },
     {
-      "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-      "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/",
-      "source": "Rest of World",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Google",
+      "major": true,
+      "official": true,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-11-24T16:00:00+00:00"
+    },
+    {
+      "title": "AI is straining America’s open records systems",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "source": "MIT Technology Review",
       "major": false,
       "official": false,
-      "topic": "AI規制・利用制限",
-      "reason": "AIを使える条件や、使い方にかかる制約を確認する材料。",
-      "published": "2026-11-25T11:00:00+00:00"
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-11-25T10:00:00+00:00"
     }
   ]
 }
