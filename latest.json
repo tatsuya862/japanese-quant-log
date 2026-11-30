@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "lives": [
+    {
+      "title": "【AI】運送業×AI_活用事例と20代会社員が今すぐやめるべきこと_雑談多め",
+      "url": "https://www.youtube.com/watch?v=eOrmqlmogF4",
+      "published": "2026-11-29T14:21:20+00:00"
+    },
     {
       "title": "【AI】男子必見_20代スキンケア市場はコロナ以降1.8倍_美容業界のAI導入成功事例",
       "url": "https://www.youtube.com/watch?v=7SUF8cFmtlA",
       "published": "2026-11-28T17:10:03+00:00"
-    },
-    {
-      "title": "【AI】運送業×AI_活用事例と20代会社員が今すぐやめるべきこと_雑談多め",
-      "url": "https://www.youtube.com/watch?v=eOrmqlmogF4",
-      "published": "2026-11-28T04:46:42+00:00"
     },
     {
       "title": "【AI】普通の人と変わり者、個性が生む成功と失敗／標準的な回答の価値低下／雑談多め",
@@ -48,16 +48,6 @@
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "title": "AI is straining America’s open records systems",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-11-25T10:00:00+00:00"
     }
   ]
 }
