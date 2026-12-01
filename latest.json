@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "lives": [
     {
       "title": "【AI】運送業×AI_活用事例と20代会社員が今すぐやめるべきこと_雑談多め",
@@ -7,47 +7,47 @@
       "published": "2026-11-29T14:21:20+00:00"
     },
     {
+      "title": "【AI】成約率最大3倍／国内大手企業の営業部門のAI導入事例／AI運用の課題と失敗",
+      "url": "https://www.youtube.com/watch?v=VD5iZ7dYhQA",
+      "published": "2026-11-29T02:05:17+00:00"
+    },
+    {
       "title": "【AI】男子必見_20代スキンケア市場はコロナ以降1.8倍_美容業界のAI導入成功事例",
       "url": "https://www.youtube.com/watch?v=7SUF8cFmtlA",
       "published": "2026-11-28T17:10:03+00:00"
-    },
-    {
-      "title": "【AI】普通の人と変わり者、個性が生む成功と失敗／標準的な回答の価値低下／雑談多め",
-      "url": "https://www.youtube.com/watch?v=__WLpP9AJ6U",
-      "published": "2026-11-23T13:35:52+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
     {
-      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-      "url": "https://www.infoq.com/news/2026/11/google-long-context-training/",
-      "source": "InfoQ",
-      "major": true,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-11-28T16:00:00+00:00"
-    },
-    {
-      "title": "全府省庁の約18万人の政府職員を対象としたガバメントAI 源内の大規模実証を開始します",
-      "url": "https://www.digital.go.jp/news/2d69c287-2897-46d8-a28f-ea5a1fc9bce9",
-      "source": "デジタル庁",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-11-27T06:00:00+00:00"
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "source": "Google",
       "major": true,
       "official": true,
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-11-24T16:00:00+00:00"
+      "published": "2026-11-30T15:00:00+00:00"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "major": true,
+      "official": true,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "title": "As gold’s strategic appeal grows, China’s SOEs look deeper into Africa",
+      "url": "https://www.scmp.com/economy/policy/article/3376269/golds-strategic-appeal-grows-chinas-soes-look-deeper-africa",
+      "source": "South China Morning Post",
+      "major": false,
+      "official": false,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-11-30T10:00:12+00:00"
     }
   ]
 }
