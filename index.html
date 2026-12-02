@@ -92,27 +92,37 @@
     <section class="membership-section service-contact" id="contact">
       <div class="contact-intro">
         <p class="section-label">Contact</p>
-        <p>必要事項を入力すると、Gmailまたはメールアプリにお問い合わせ内容を引き継ぎます。</p>
+        <p id="contact-legacy-intro">必要事項を入力すると、Gmailまたはメールアプリにお問い合わせ内容を引き継ぎます。</p>
+        <div id="contact-direct-intro" hidden>
+          <p>返信先と困っていることを入力すると、このページからお問い合わせを送信できます。</p>
+          <p><a href="privacy.html">入力した情報の取り扱い</a>をご確認ください。パスワードやカード情報などは入力しないでください。</p>
+        </div>
       </div>
-      <form class="contact-form" id="contact-form" action="mailto:quantlog.tatsuya@gmail.com" method="post" enctype="text/plain">
+      <form class="contact-form" id="contact-form" data-direct-endpoint="https://script.google.com/macros/s/AKfycbw5JnpvyjUmgWbJMRD2_9rpvPbEnbzbMEPngqc-1jhyOkVq6J3SLlDWVuAQw8k6vIsV/exec" action="mailto:quantlog.tatsuya@gmail.com" method="post" enctype="text/plain">
         <label>
-          氏名
-          <input type="text" name="name" autocomplete="name" required>
+          <span id="contact-name-label">氏名</span>
+          <input type="text" name="name" autocomplete="name" maxlength="80" required>
         </label>
         <label>
           メールアドレス
-          <input type="email" name="email" autocomplete="email" required>
+          <input type="email" name="email" autocomplete="email" maxlength="254" required>
         </label>
         <label>
           問い合せ内容
-          <textarea name="message" rows="6" required></textarea>
+          <textarea name="message" rows="6" maxlength="2000" required></textarea>
         </label>
-        <div class="contact-actions">
-          <button type="submit" value="gmail">Gmailで作成</button>
-          <button type="submit" value="mail-app">メールアプリで作成</button>
-          <button type="button" id="copy-contact">宛先と本文をコピー</button>
+        <div id="contact-direct-actions" hidden>
+          <div hidden><input type="text" name="website" autocomplete="off" tabindex="-1"></div>
+          <div class="contact-actions"><button type="submit" value="direct">お問い合わせを送信</button></div>
         </div>
-        <p class="contact-note">作成画面で内容を確認して送信してください。Gmailを使わない場合はコピーして普段お使いのメールから送れます。</p>
+        <div id="contact-legacy-actions">
+          <div class="contact-actions">
+            <button type="submit" value="gmail">Gmailで作成</button>
+            <button type="submit" value="mail-app">メールアプリで作成</button>
+            <button type="button" id="copy-contact">宛先と本文をコピー</button>
+          </div>
+          <p class="contact-note">作成画面で内容を確認して送信してください。Gmailを使わない場合はコピーして普段お使いのメールから送れます。</p>
+        </div>
         <p class="contact-note" id="contact-status" role="status" aria-live="polite"></p>
         <p class="contact-note">宛先：<a href="mailto:quantlog.tatsuya@gmail.com">quantlog.tatsuya@gmail.com</a></p>
       </form>
@@ -134,7 +144,7 @@
     </p>
     <p class="footer-copyright">©2026 Quant Log by Tatsuya</p>
   </footer>
-  <script src="membership.js?v=20261127-contact-options"></script>
+  <script src="membership.js?v=20261202-contact-direct"></script>
   <script>
     const track = document.querySelector(".service-hero-track");
     const slides = [...(track?.querySelectorAll(".service-hero-slide") || [])];
