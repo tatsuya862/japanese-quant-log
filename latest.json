@@ -1,43 +1,53 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "lives": [
     {
-      "title": "【AI】20代必見_変化の速い時代に何を学ぶべきか？騙されにくくなる、適切な判断材料になる",
-      "url": "https://www.youtube.com/watch?v=mbc0AArUu-Q",
-      "published": "2026-12-02T12:02:12+00:00"
+      "title": "【AI】20代必見_20代個人がAI事業化で独立_収益増加、投下時間削減_失敗例から学びを得る",
+      "url": "https://www.youtube.com/watch?v=mScVoR315Og",
+      "published": "2026-12-03T16:58:39+00:00"
     },
     {
       "title": "【AI】20代必見_変化の速い時代に何を学ぶべきか？騙されにくくなる、適切な判断材料になる、後編",
       "url": "https://www.youtube.com/watch?v=pKE6mSx2ugA",
-      "published": "2026-12-01T23:17:54+00:00"
+      "published": "2026-12-02T18:01:20+00:00"
     },
     {
-      "title": "【AI】成約率最大3倍／国内大手企業の営業部門のAI導入事例／AI運用の課題と失敗",
-      "url": "https://www.youtube.com/watch?v=VD5iZ7dYhQA",
-      "published": "2026-12-01T12:00:13+00:00"
+      "title": "【AI】20代必見_変化の速い時代に何を学ぶべきか？騙されにくくなる、適切な判断材料になる",
+      "url": "https://www.youtube.com/watch?v=mbc0AArUu-Q",
+      "published": "2026-12-02T12:02:12+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
     {
-      "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
-      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
-      "source": "Amazon",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
       "major": true,
       "official": true,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-02T14:00:05+00:00"
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-03T14:00:00+00:00"
     },
     {
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch",
+      "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+      "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+      "source": "InfoQ",
       "major": false,
       "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-02T13:01:50+00:00"
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-03T13:00:00+00:00"
+    },
+    {
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "source": "Publickey",
+      "major": true,
+      "official": false,
+      "topic": "個人の稼ぎ方",
+      "reason": "個人がAIで仕事を得る方法や、求められる技能の変化を考える材料。",
+      "published": "2026-12-02T15:53:35+00:00"
     },
     {
       "title": "Securing the enterprise with AI detection and response",
@@ -45,29 +55,9 @@
       "source": "MIT Technology Review",
       "major": false,
       "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
       "published": "2026-12-01T13:00:00+00:00"
-    },
-    {
-      "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
-      "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/",
-      "source": "InfoQ",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-01T11:00:00+00:00"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google",
-      "major": true,
-      "official": true,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-11-30T15:00:00+00:00"
     }
   ]
 }
