@@ -1,6 +1,11 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "lives": [
+    {
+      "title": "【AI】売上5倍、利益率10倍_飲食店のAI導入事例、失敗事例",
+      "url": "https://www.youtube.com/watch?v=RJa6sd23zYA",
+      "published": "2026-12-05T00:25:24+00:00"
+    },
     {
       "title": "【AI】20代必見_20代個人がAI事業化で独立_収益増加、投下時間削減_失敗例から学びを得る",
       "url": "https://www.youtube.com/watch?v=mScVoR315Og",
@@ -10,24 +15,39 @@
       "title": "【AI】20代必見_変化の速い時代に何を学ぶべきか？騙されにくくなる、適切な判断材料になる、後編",
       "url": "https://www.youtube.com/watch?v=pKE6mSx2ugA",
       "published": "2026-12-02T18:01:20+00:00"
-    },
-    {
-      "title": "【AI】20代必見_変化の速い時代に何を学ぶべきか？騙されにくくなる、適切な判断材料になる",
-      "url": "https://www.youtube.com/watch?v=mbc0AArUu-Q",
-      "published": "2026-12-02T12:02:12+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "source": "AWS",
+      "major": true,
+      "official": true,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-12-04T15:47:36+00:00"
+    },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
       "source": "OpenAI",
       "major": true,
       "official": true,
-      "topic": "仕事の取捨選択",
-      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch",
+      "major": false,
+      "official": false,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-12-03T14:20:33+00:00"
     },
     {
       "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
@@ -35,19 +55,9 @@
       "source": "InfoQ",
       "major": false,
       "official": false,
-      "topic": "仕事の取捨選択",
-      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-03T13:00:00+00:00"
-    },
-    {
-      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
-      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-      "source": "Publickey",
-      "major": true,
-      "official": false,
-      "topic": "個人の稼ぎ方",
-      "reason": "個人がAIで仕事を得る方法や、求められる技能の変化を考える材料。",
-      "published": "2026-12-02T15:53:35+00:00"
     },
     {
       "title": "Securing the enterprise with AI detection and response",
@@ -55,8 +65,8 @@
       "source": "MIT Technology Review",
       "major": false,
       "official": false,
-      "topic": "仕事の取捨選択",
-      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-01T13:00:00+00:00"
     }
   ]
