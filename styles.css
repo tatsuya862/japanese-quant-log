@@ -2601,6 +2601,7 @@ h3 {
 }
 
 .live-free-section {
+  scroll-margin-top: 88px;
   padding-top: clamp(2.2rem, 5vw, 3.5rem);
   padding-bottom: clamp(2.4rem, 5vw, 3.8rem);
   border-bottom: 1px solid var(--line-soft);
@@ -5089,7 +5090,8 @@ h3 {
   gap: 0.35rem;
 }
 
-.home-demand-poll button {
+.home-demand-poll button,
+.home-demand-article-link {
   min-height: 44px;
   padding: 0.2rem 0.65rem;
   border: 1px solid var(--line);
@@ -5101,12 +5103,14 @@ h3 {
   cursor: pointer;
 }
 
-.home-demand-poll button:hover {
+.home-demand-poll button:hover,
+.home-demand-article-link:hover {
   border-color: var(--gold-soft);
   background: #291f0d;
 }
 
-.home-demand-poll button:focus-visible {
+.home-demand-poll button:focus-visible,
+.home-demand-article-link:focus-visible {
   outline: 2px solid var(--gold-soft);
   outline-offset: 2px;
 }
@@ -5123,6 +5127,21 @@ h3 {
   margin: 0;
   font-size: 1rem;
   text-align: center;
+}
+
+.home-demand-article-link:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.home-demand-article-link--direct {
+  position: absolute;
+  top: 0.55rem;
+  right: clamp(0.65rem, 3vw, 2rem);
+  z-index: 3;
+  background: #120f0a;
 }
 
 .wine-feature {

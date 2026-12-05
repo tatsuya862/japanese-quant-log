@@ -14,7 +14,7 @@
     gtag('config', 'G-RB2ZGN11KY');
   </script>
   <link rel="icon" type="image/png" href="assets/favicon_16x16.png">
-  <link rel="stylesheet" href="styles.css?v=20261205-home-demand-poll">
+  <link rel="stylesheet" href="styles.css?v=20261206-live-article">
 </head>
 <body class="membership-page service-page">
   <header class="site-header membership-header">
@@ -30,6 +30,7 @@
     <nav>
       <a href="#hero">Home</a>
       <a href="ai-news/">AI News</a>
+      <a href="#live-free">Articles</a>
       <a href="#apps">Samples</a>
       <a href="service.html">Services</a>
       <a href="philosophy.html">About</a>
@@ -44,23 +45,27 @@
   </header>
 
   <main>
-    <section class="home-demand-poll" id="home-demand-poll" aria-label="ひとことアンケート" hidden>
+    <section class="home-demand-poll" id="home-demand-poll" aria-label="ひとことアンケート" data-article-url="2026-12-06-ai-it-news.html" hidden>
       <div class="home-demand-poll-inner">
         <div class="home-demand-poll-question" id="home-demand-poll-question">
-          <h2 id="home-demand-poll-title">いま、不便を感じるのはどれですか？</h2>
+          <h2 id="home-demand-poll-title">いま、手間を減らしたいのは？</h2>
           <div class="home-demand-poll-choices" role="group" aria-labelledby="home-demand-poll-title">
-            <button type="button" data-poll-choice="work">仕事上</button>
+            <button type="button" data-poll-choice="work">仕事</button>
             <button type="button" data-poll-choice="personal">私生活</button>
             <button type="button" data-poll-choice="none">特にない</button>
           </div>
         </div>
-        <p class="home-demand-poll-thanks" id="home-demand-poll-thanks" tabindex="-1" hidden>ご回答ありがとうございます。</p>
+        <p class="home-demand-poll-thanks" id="home-demand-poll-thanks" tabindex="-1" hidden>
+          <span>ご回答ありがとうございます。</span>
+          <a class="home-demand-article-link" id="home-demand-poll-article" hidden>今日の配信まとめを読む</a>
+        </p>
         <button class="home-demand-poll-close" type="button" aria-label="アンケートを閉じる">×</button>
       </div>
     </section>
 
     <section class="wine-feature wine-feature-hero" id="hero" aria-label="HP サンプル">
       <div class="wine-feature-stage">
+        <a class="home-demand-article-link home-demand-article-link--direct" id="home-demand-article-direct" hidden>記事だけ読む</a>
         <div class="wine-feature-media" aria-hidden="true">
           <div class="wine-feature-frame is-current"><img src="assets/wine-site-screenshot.png" alt="" fetchpriority="high"></div>
           <iframe class="wine-feature-frame" src="https://wine-with-tatsuya.quantlog.chatgpt.site/#find" title="ワインを探す画面" tabindex="-1" loading="eager" onload="this.dataset.ready='true'"></iframe>
@@ -100,6 +105,22 @@
           </article>
         </div>
         <div class="service-hero-actions"><p class="service-hero-price">￥20,000(税込) 初回限定</p><a class="btn primary" href="app-samples.html">アプリサンプル</a></div>
+      </div>
+    </section>
+
+    <section class="membership-section live-free-section" id="live-free" aria-labelledby="articles-heading">
+      <div class="section-heading">
+        <h2 id="articles-heading">無料記事</h2>
+      </div>
+      <div class="article-links live-article-links">
+        <a href="2026-12-06-ai-it-news.html">
+          <span><time datetime="2026-12-06">2026.12.06</time> YouTubeライブまとめ</span>
+          <strong>20代の生活から見る、2026年のAI・ITニュース3選と対策2つ</strong>
+        </a>
+        <a href="time-change-exploration-focus.html"><strong>変化しないことで失うもの</strong></a>
+        <a href="time-goal-long-game.html"><strong>目標が苦手な人ほど、時間を失いやすい</strong></a>
+        <a href="time-long-game-no.html"><strong>忙しい人ほど、長期戦略を失いやすい</strong></a>
+        <a href="money-script-dependency.html"><strong>経済依存のマネースクリプト</strong></a>
       </div>
     </section>
 
@@ -162,6 +183,22 @@
       const poll = document.getElementById("home-demand-poll");
       const question = document.getElementById("home-demand-poll-question");
       const thanks = document.getElementById("home-demand-poll-thanks");
+      const articleUrl = poll.dataset.articleUrl.trim();
+      const articleLink = document.getElementById("home-demand-poll-article");
+      const directArticleLink = document.getElementById("home-demand-article-direct");
+      if (articleUrl) {
+        const destination = new URL(articleUrl, document.baseURI);
+        destination.searchParams.set("article_entry", "poll_answer");
+        articleLink.href = destination.href;
+        articleLink.hidden = false;
+        destination.searchParams.set("article_entry", "skip_poll");
+        directArticleLink.href = destination.href;
+        directArticleLink.hidden = false;
+        thanks.querySelector("span").hidden = true;
+        articleLink.addEventListener("click", () => {
+          window.gtag?.("event", "demand_poll_article_click", { link_url: articleLink.href });
+        });
+      }
       const storageKey = "quant-log-home-demand-poll-v1";
       const readState = () => {
         try {
@@ -196,15 +233,17 @@
         recordView();
         saveState("answered");
         window.gtag?.("event", "demand_poll_answer", { poll_choice: choice.dataset.pollChoice });
+        directArticleLink.hidden = true;
         thanks.hidden = false;
-        thanks.focus({ preventScroll: true });
+        (articleUrl ? articleLink : thanks).focus({ preventScroll: true });
         question.hidden = true;
       });
       poll.querySelector(".home-demand-poll-close").addEventListener("click", () => {
         recordView();
         if (state !== "answered") saveState("dismissed");
         poll.hidden = true;
-        document.querySelector(".wine-feature-actions a")?.focus({ preventScroll: true });
+        directArticleLink.hidden = !articleUrl;
+        (articleUrl ? directArticleLink : document.querySelector(".wine-feature-actions a"))?.focus({ preventScroll: true });
       });
       window.addEventListener("pageshow", (event) => {
         if (!event.persisted) return;
@@ -212,7 +251,10 @@
         if (!restoredState) return;
         state = restoredState;
         observer?.disconnect();
-        if (isFinished(state)) poll.hidden = true;
+        if (isFinished(state)) {
+          poll.hidden = true;
+          directArticleLink.hidden = !articleUrl;
+        }
       });
 
       poll.hidden = false;
