@@ -14,7 +14,7 @@
     gtag('config', 'G-RB2ZGN11KY');
   </script>
   <link rel="icon" type="image/png" href="assets/favicon_16x16.png">
-  <link rel="stylesheet" href="styles.css?v=20261202-about-profile">
+  <link rel="stylesheet" href="styles.css?v=20261205-home-demand-poll">
 </head>
 <body class="membership-page service-page">
   <header class="site-header membership-header">
@@ -45,6 +45,21 @@
   </header>
 
   <main>
+    <section class="home-demand-poll" id="home-demand-poll" aria-label="ひとことアンケート" hidden>
+      <div class="home-demand-poll-inner">
+        <div class="home-demand-poll-question" id="home-demand-poll-question">
+          <h2 id="home-demand-poll-title">いま、不便を感じるのはどれですか？</h2>
+          <div class="home-demand-poll-choices" role="group" aria-labelledby="home-demand-poll-title">
+            <button type="button" data-poll-choice="work">仕事上</button>
+            <button type="button" data-poll-choice="personal">私生活</button>
+            <button type="button" data-poll-choice="none">特にない</button>
+          </div>
+        </div>
+        <p class="home-demand-poll-thanks" id="home-demand-poll-thanks" tabindex="-1" hidden>ご回答ありがとうございます。</p>
+        <button class="home-demand-poll-close" type="button" aria-label="アンケートを閉じる">×</button>
+      </div>
+    </section>
+
     <section class="wine-feature wine-feature-hero" id="hero" aria-label="HP Sample">
       <div class="wine-feature-stage">
         <div class="wine-feature-media" aria-hidden="true">
@@ -144,6 +159,78 @@
     </p>
     <p class="footer-copyright">©2026 Quant Log by Tatsuya</p>
   </footer>
+  <script>
+    (() => {
+      const poll = document.getElementById("home-demand-poll");
+      const question = document.getElementById("home-demand-poll-question");
+      const thanks = document.getElementById("home-demand-poll-thanks");
+      const storageKey = "quant-log-home-demand-poll-v1";
+      const readState = () => {
+        try {
+          return sessionStorage.getItem(storageKey);
+        } catch {
+          return null;
+        }
+      };
+      let state = readState();
+      const isFinished = (value) => value === "answered" || value === "dismissed";
+      if (isFinished(state)) return;
+
+      let observer;
+      const saveState = (value) => {
+        state = value;
+        try {
+          sessionStorage.setItem(storageKey, value);
+        } catch {
+          // The current page still prevents duplicate responses without storage.
+        }
+      };
+      const recordView = () => {
+        if (state) return;
+        saveState("viewed");
+        observer?.disconnect();
+        window.gtag?.("event", "demand_poll_view");
+      };
+
+      poll.addEventListener("click", (event) => {
+        const choice = event.target.closest("button[data-poll-choice]");
+        if (!choice || isFinished(state)) return;
+        recordView();
+        saveState("answered");
+        window.gtag?.("event", "demand_poll_answer", { poll_choice: choice.dataset.pollChoice });
+        thanks.hidden = false;
+        thanks.focus({ preventScroll: true });
+        question.hidden = true;
+      });
+      poll.querySelector(".home-demand-poll-close").addEventListener("click", () => {
+        recordView();
+        if (state !== "answered") saveState("dismissed");
+        poll.hidden = true;
+        document.querySelector(".wine-feature-actions a")?.focus({ preventScroll: true });
+      });
+      window.addEventListener("pageshow", (event) => {
+        if (!event.persisted) return;
+        const restoredState = readState();
+        if (!restoredState) return;
+        state = restoredState;
+        observer?.disconnect();
+        if (isFinished(state)) poll.hidden = true;
+      });
+
+      poll.hidden = false;
+      if (state || !("IntersectionObserver" in window)) return;
+      observer = new IntersectionObserver(([entry]) => {
+        if (!document.hidden && entry.intersectionRatio >= 0.5) recordView();
+      }, { threshold: 0.5 });
+      const observeWhenVisible = () => {
+        if (document.hidden || state || poll.hidden) return;
+        observer.unobserve(poll);
+        observer.observe(poll);
+      };
+      document.addEventListener("visibilitychange", observeWhenVisible);
+      observeWhenVisible();
+    })();
+  </script>
   <script src="membership.js?v=20261202-contact-direct"></script>
   <script>
     const track = document.querySelector(".service-hero-track");
