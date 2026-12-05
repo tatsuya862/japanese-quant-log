@@ -38,7 +38,7 @@ if (directContact) {
   contactForm.querySelector("#contact-legacy-actions").hidden = true;
   contactForm.querySelector("#contact-direct-actions").hidden = false;
   contactForm.elements.namedItem("name").required = false;
-  contactForm.querySelector("#contact-name-label").textContent = "お名前（任意）";
+  contactForm.querySelector("#contact-name-label").textContent = "氏名（任意）";
 }
 
 contactForm?.addEventListener("submit", async (event) => {

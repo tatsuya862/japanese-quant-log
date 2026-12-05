@@ -4697,6 +4697,8 @@ h3 {
   line-height: 1.9;
 }
 
+#contact-direct-intro > p:first-child { margin-top: 0; }
+
 .contact-form {
   display: grid;
   gap: 1.25rem;
@@ -4981,6 +4983,7 @@ h3 {
 
 .service-hero-slide-copy .section-label,
 .wine-feature .section-label { font-family: var(--serif); }
+.service-hero-slide-copy .section-label { font-size: 1.52rem; }
 
 .service-hero-gallery {
   width: 100%;
@@ -5036,6 +5039,7 @@ h3 {
 
 .service-hero-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
@@ -5046,7 +5050,7 @@ h3 {
 .service-page .service-hero .btn { font-family: var(--serif); }
 
 .service-hero-actions p { margin: 0; color: var(--muted); font-size: 0.85rem; }
-.service-hero-actions .service-hero-price { color: var(--gold-soft); font-family: var(--serif); font-size: 1rem; }
+.service-hero-actions .service-hero-price { flex: 1 1 16rem; color: var(--gold-soft); font-family: var(--serif); font-size: 2rem; }
 
 .home-demand-poll {
   padding: 0.55rem clamp(0.65rem, 3vw, 2rem);
