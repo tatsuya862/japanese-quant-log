@@ -5049,7 +5049,7 @@ h3 {
 .service-page .service-hero .btn { font-family: var(--serif); }
 
 .service-hero-actions p { margin: 0; color: var(--muted); font-size: 0.85rem; }
-.service-hero-actions .service-hero-price { flex: 1 1 16rem; color: var(--gold-soft); font-family: var(--serif); font-size: 1.5rem; }
+.service-hero-actions .service-hero-price { color: var(--gold-soft); font-family: var(--serif); font-size: 1.5rem; }
 
 .home-demand-poll {
   padding: 0.55rem clamp(0.65rem, 3vw, 2rem);
