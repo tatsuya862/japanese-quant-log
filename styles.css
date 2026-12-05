@@ -4983,6 +4983,7 @@ h3 {
 
 .service-hero-slide-copy .section-label,
 .wine-feature .section-label { font-family: var(--serif); }
+.service-hero-slide-copy .section-label { font-size: 0.95rem; }
 
 .service-hero-gallery {
   width: 100%;
