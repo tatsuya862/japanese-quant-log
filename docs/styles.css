@@ -5090,6 +5090,10 @@ h3 {
   gap: 0.35rem;
 }
 
+.home-demand-poll-choices .home-demand-article-link--direct {
+  margin-left: 0.8rem;
+}
+
 .home-demand-poll button,
 .home-demand-article-link {
   min-height: 44px;
@@ -5137,11 +5141,36 @@ h3 {
 }
 
 .home-demand-article-link--direct {
-  position: absolute;
-  top: 0.55rem;
-  right: clamp(0.65rem, 3vw, 2rem);
-  z-index: 3;
   background: #120f0a;
+}
+
+@media (max-width: 560px) {
+  .home-demand-poll button,
+  .home-demand-article-link {
+    padding-inline: 0.3rem;
+    font-size: 0.8rem;
+  }
+
+  .home-demand-poll-choices .home-demand-article-link--direct {
+    margin-left: 0.45rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .home-demand-poll button,
+  .home-demand-article-link {
+    min-height: 38px;
+    padding-inline: 0.15rem;
+    font-size: 0.65rem;
+  }
+
+  .home-demand-poll-choices {
+    gap: 0.2rem;
+  }
+
+  .home-demand-poll-choices .home-demand-article-link--direct {
+    margin-left: 0.25rem;
+  }
 }
 
 .wine-feature {
