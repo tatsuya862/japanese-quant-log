@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "lives": [
+    {
+      "title": "【2027年】社会保険負担増で手取り減る／金利上昇で住宅コスト増加／若手未経験の転職狭まる／当たり前の前提が電池切れ",
+      "url": "https://www.youtube.com/watch?v=4mps6HZoIGk",
+      "published": "2026-12-05T16:32:21+00:00"
+    },
     {
       "title": "【AI】売上5倍、利益率10倍_飲食店のAI導入事例、失敗事例",
       "url": "https://www.youtube.com/watch?v=RJa6sd23zYA",
-      "published": "2026-12-05T00:25:24+00:00"
+      "published": "2026-12-05T13:41:37+00:00"
     },
     {
-      "title": "【AI】20代必見_20代個人がAI事業化で独立_収益増加、投下時間削減_失敗例から学びを得る",
-      "url": "https://www.youtube.com/watch?v=mScVoR315Og",
-      "published": "2026-12-03T16:58:39+00:00"
-    },
-    {
-      "title": "【AI】20代必見_変化の速い時代に何を学ぶべきか？騙されにくくなる、適切な判断材料になる、後編",
-      "url": "https://www.youtube.com/watch?v=pKE6mSx2ugA",
-      "published": "2026-12-02T18:01:20+00:00"
+      "title": "【無料記事開始】20代へ_AI普及で新卒採用減る見込み_マイナビ調査‗他、2026年ニュース2選／今日からできる対策2選",
+      "url": "https://www.youtube.com/watch?v=MMF8rcxj9hA",
+      "published": "2026-12-05T03:50:44+00:00"
     }
   ],
   "reusedLives": false,
@@ -58,16 +58,6 @@
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-03T13:00:00+00:00"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-01T13:00:00+00:00"
     }
   ]
 }
