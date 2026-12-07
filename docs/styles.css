@@ -43,6 +43,7 @@
 
 .brand-hero-copy {
   position: absolute;
+  z-index: 2;
   right: clamp(1.5rem, 8vw, 8rem);
   bottom: clamp(3.5rem, 11vw, 8rem);
   left: clamp(1.5rem, 8vw, 8rem);
