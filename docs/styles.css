@@ -43,18 +43,18 @@
 
 .brand-hero-copy {
   position: absolute;
-  z-index: 2;
+  z-index: 10;
   right: clamp(1.5rem, 8vw, 8rem);
   bottom: clamp(3.5rem, 11vw, 8rem);
   left: clamp(1.5rem, 8vw, 8rem);
   max-width: 720px;
-  color: var(--text);
+  color: #fff;
   font-family: var(--serif);
 }
 
 .brand-hero-copy .section-label { margin: 0 0 1.25rem; color: var(--gold-soft); }
 .brand-hero-copy h1 { margin: 0; font-size: clamp(2.7rem, 7vw, 6.5rem); font-weight: 400; letter-spacing: 0.03em; line-height: 1.08; }
-.brand-hero-copy > p:not(.section-label) { margin: 1.15rem 0 1.8rem; color: rgba(249, 246, 238, 0.78); font-size: clamp(0.95rem, 1.6vw, 1.25rem); line-height: 1.85; }
+.brand-hero-copy > p:not(.section-label) { margin: 1.15rem 0 1.8rem; color: rgba(255, 255, 255, 0.86); font-size: clamp(0.95rem, 1.6vw, 1.25rem); line-height: 1.85; }
 .brand-hero-copy .btn { min-width: 9.5rem; text-align: center; }
 
 @media (max-width: 700px) {
