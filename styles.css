@@ -5342,6 +5342,7 @@ h3 {
 .service-philosophy h1,
 .service-philosophy h2 { margin: 0.8rem 0 1.2rem; font-size: clamp(2rem, 4vw, 4rem); }
 .service-philosophy > p:last-child { max-width: 44em; margin: 0; color: var(--muted); line-height: 1.9; }
+.philosophy-cta { width: min(1180px, calc(100% - 3rem)); margin: 0 auto; padding: 2rem 0 0; }
 .philosophy-page .profile { padding: clamp(1.5rem, 4vw, 3.25rem) 0; }
 
 @media (max-width: 820px) {
@@ -5358,6 +5359,7 @@ h3 {
   .wine-feature-image-link::after { inset: 50% 0 0; background: linear-gradient(transparent, #171410 35%); }
   .wine-feature-copy { bottom: 6.5rem; }
   .service-philosophy,
+  .philosophy-cta,
   .philosophy-page .profile { width: min(100% - 2rem, 720px); }
 }
 
