@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "lives": [
     {
-      "title": "【2027年】社会保険負担増で手取り減る／金利上昇で住宅コスト増加／若手未経験の転職狭まる／当たり前の前提が電池切れ",
-      "url": "https://www.youtube.com/watch?v=4mps6HZoIGk",
-      "published": "2026-12-05T16:32:21+00:00"
+      "title": "【AI】20代必見_建設業のAI導入事例、失敗する企業はこれが多い_成功実例_出典・根拠. 船井総合研究所による建設業AI活用分析",
+      "url": "https://www.youtube.com/watch?v=tJCTY5-3bxs",
+      "published": "2026-12-07T00:08:12+00:00"
     },
     {
-      "title": "【AI】売上5倍、利益率10倍_飲食店のAI導入事例、失敗事例",
-      "url": "https://www.youtube.com/watch?v=RJa6sd23zYA",
-      "published": "2026-12-05T13:41:37+00:00"
+      "title": "【2027年】20代へ‗狙い目の転職業種はM＆A、睡眠ビジネス‗縮小産業はTatsuyaがよく買うあれ‗各研究所のデータから考察Gemini",
+      "url": "https://www.youtube.com/watch?v=9BzmX3YkGwY",
+      "published": "2026-12-06T18:49:37+00:00"
     },
     {
       "title": "【無料記事開始】20代へ_AI普及で新卒採用減る見込み_マイナビ調査‗他、2026年ニュース2選／今日からできる対策2選",
       "url": "https://www.youtube.com/watch?v=MMF8rcxj9hA",
-      "published": "2026-12-05T03:50:44+00:00"
+      "published": "2026-12-06T12:21:50+00:00"
     }
   ],
   "reusedLives": false,
@@ -38,16 +38,6 @@
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-03T14:20:33+00:00"
     },
     {
       "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
