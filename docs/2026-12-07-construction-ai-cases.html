@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>中小建設業のAI導入、成功2社と失敗の構造 | Quant Log by Tatsuya</title>
+  <meta name="description" content="国内の中小建設業で公表されたコマツと中野建設のDX事例、そしてAI導入が定着しない構造的な失敗パターンを整理します。">
+  <link rel="canonical" href="https://tatsuya862.github.io/japanese-quant-log/2026-12-07-construction-ai-cases.html">
+  <link rel="icon" type="image/png" href="assets/favicon_16x16.png">
+  <link rel="stylesheet" href="styles.css?v=20261207-live-article">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RB2ZGN11KY"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-RB2ZGN11KY');</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Quant Log by Tatsuya"><span class="brand-main">Quant Log</span><span class="brand-sub">by Tatsuya</span></a>
+    <a class="text-link" href="articles.html">記事一覧</a>
+  </header>
+  <main class="interest-page">
+    <article class="interest-hero">
+      <p class="section-label"><time datetime="2026-12-07">2026年12月7日</time> YouTubeライブ記事</p>
+      <h1>中小建設業のAI導入、成功2社と失敗の構造</h1>
+      <div class="interest-panel"><p>中小建設業のAI活用は、ツールの新しさよりも、<strong>負担が集中する一つの工程を特定し、人が確認できる形で現場に組み込めるか</strong>で成否が分かれます。今回は、企業名と結果が公表された2社と、複数の支援・調査資料から共通して見える失敗パターンを分けて整理します。</p></div>
+
+      <section class="doc-panel" aria-labelledby="komatsu"><h2 id="komatsu">1. コマツ株式会社：壁紙の品番特定を5秒に</h2>
+        <p><strong>導入前の課題。</strong> 大阪府東大阪市で内装工事などを手がける社員12人のコマツでは、リフォーム現場で既存の壁紙のメーカー・品番を特定する作業が、見本帳の確認やサンプル取り寄せを含めて負担になっていました。</p>
+        <p><strong>施策と結果。</strong> 同志社大学と産学連携し、スマートフォンで壁紙を撮影するとAIが品番候補を上位5件まで示す「かべぴた」を開発しました。IPAの取材では、識別精度は90％以上、月平均約3万回利用され、会員数は2026年10月時点で4万5,000人超とされています。無料公開によって、自社だけでなく業界全体の利用を狙った点も特徴です。 <a href="https://dx.ipa.go.jp/interview-komatsu">IPA・DX SQUAREの取材記事</a></p>
+        <p><strong>原因の仮説。</strong> 成功の中心は「AIを導入したこと」ではなく、現場で時間を使っていた単一工程に絞り、スマホ撮影という短い操作に落としたことです。候補表示後の人の確認を残せるため、誤判定がそのまま施工判断になる設計でもありません。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="nakano"><h2 id="nakano">2. 中野建設：経理・定型業務からDXを内製化</h2>
+        <p><strong>導入前の課題。</strong> 佐賀県の株式会社中野建設では、請求・入金情報の照合や入力で、経理担当者がデータを転記し、各部門へ目視確認を依頼する手作業が残っていました。入金元の口座名だけでは工事を特定しにくく、部署間の情報連携もボトルネックでした。 <a href="https://sw2.jp/usecase/case-nakano/">START WITH WHYの導入事例</a></p>
+        <p><strong>施策と結果。</strong> 自社データを使って照合ロジックを検討し、RPA・OCRなどを組み合わせて請求支払業務を自動化しました。公表資料では、全社で年間<strong>1,500時間</strong>の削減とされています。ただし、この数字はAI単独ではなく、RPA・OCR・業務改善を含むDXの成果として扱うのが正確です。社内研修や勉強会で作り手を増やす内製化も進めました。 <a href="https://www.nakanet.co.jp/news/%E3%80%8Cdx%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%8D%E8%A1%A8%E5%BD%B0%E5%BC%8F%E3%81%AE%E6%A7%98%E5%AD%90%E3%81%8C%E4%BD%90%E8%B3%80%E6%96%B0%E8%81%9E%E3%81%AB%E6%8E%B2%E8%BC%89/">中野建設の発表</a>・<a href="https://ab.jcci.or.jp/article/97164/">日本商工会議所の取材</a></p>
+        <p><strong>原因の仮説。</strong> 効果測定しやすい管理業務から始め、社内に改善できる人を残したことが横展開の条件でした。現場の熟練判断をいきなり置き換えず、データが揃いやすい工程で投資効果を確認した点も合理的です。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="failure"><h2 id="failure">3. 失敗の典型：導入が目的になり、現場で使われない</h2>
+        <p><strong>これは特定企業の失敗実名ではありません。</strong> 公表された支援事例・専門家の報告から見える構造パターンです。中堅・中小建設会社が、残業規制や人手不足への対応として、現場の業務分解やデータ整備を先に行わず、汎用AIや施工管理システムを一括導入します。</p>
+        <p><strong>起きること。</strong> 図面・写真・地域の慣行など、現場固有の条件をAIが扱えず、出力の確認・修正が新しい作業になります。利用率が上がらず紙やExcelへ戻るほか、無料版などへ施主情報・単価・図面を入力してしまう情報管理リスクも生じます。建設関連文書の複雑さ、経営層と現場の理解不足が初期導入の壁になった事例も報告されています。 <a href="https://news.mynavi.jp/techplus/article/20250801-3393603/">TECH+による清水建設のRAG導入振り返り</a>・<a href="https://tatelog.biz/posts/ai-construction-failure-success/">建ログの整理</a>・<a href="https://www.mlit.go.jp/policy/shingikai/content/002028336.pdf#page=12">国土交通省資料</a></p>
+        <p><strong>構造的な原因。</strong> 現場の一件の作業時間を測らず、AI利用を成果指標にしてしまうことです。現場には例外が多く、誤りの責任も残ります。したがって、導入前に「どの入力をAIに渡し、どこから人が確認し、何分減れば成功か」を決めない限り、ツールを増やしても成果は増えません。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="comparison"><h2 id="comparison">成功と失敗を分ける境界線</h2>
+        <table class="work-table"><thead><tr><th>観点</th><th>成功事例</th><th>失敗パターン</th></tr></thead><tbody>
+          <tr><th scope="row">起点</th><td>壁紙特定、入金照合など一工程の痛み</td><td>「まずAIを入れる」という号令</td></tr>
+          <tr><th scope="row">人の役割</th><td>候補・自動化の後を人が確認し改善</td><td>責任と修正手順が未定義</td></tr>
+          <tr><th scope="row">定着条件</th><td>短い操作、内製化、効果測定</td><td>教育・権限・データ・現場理解が不足</td></tr>
+        </tbody></table>
+        <p>第一原理に戻ると、AI導入の成果は「AIを使ったか」ではなく、対象工程の入力・判断・出力をつなぎ直して、確認込みの総時間と品質が改善したかで決まります。最初の一手は、全社導入ではなく、1人・1工程・1週間の測定です。</p>
+      </section>
+      <section class="doc-panel"><p>この記事は、2026年12月7日に公開資料を確認して作成しました。企業の公表値は発表主体の説明であり、因果関係や業界全体への一般化を保証するものではありません。中野建設の1,500時間はAI単独の効果として扱っていません。</p></section>
+      <p><a class="text-link" href="articles.html">記事一覧へ戻る</a></p>
+    </article>
+  </main>
+  <footer class="site-footer"><p>©2026 Quant Log by Tatsuya</p><p class="footer-links"><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="legal.html">特定商取引法に基づく表記</a></p></footer>
+</body>
+</html>
