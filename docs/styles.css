@@ -20,6 +20,52 @@
   text-rendering: optimizeLegibility;
 }
 
+/* Quant Log brand hero */
+.brand-hero {
+  position: relative;
+  min-height: min(100svh, 900px);
+  overflow: hidden;
+  isolation: isolate;
+  border-bottom: 1px solid var(--line-soft);
+  background: #030404;
+}
+
+.brand-hero-video,
+.brand-hero-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.brand-hero-video { z-index: 0; object-fit: cover; object-position: center; }
+.brand-hero-overlay { z-index: 1; background: linear-gradient(180deg, rgba(2, 3, 3, 0.08) 0%, rgba(2, 3, 3, 0.16) 44%, rgba(2, 3, 3, 0.78) 100%); }
+
+.brand-hero-copy {
+  position: absolute;
+  right: clamp(1.5rem, 8vw, 8rem);
+  bottom: clamp(3.5rem, 11vw, 8rem);
+  left: clamp(1.5rem, 8vw, 8rem);
+  max-width: 720px;
+  color: var(--text);
+  font-family: var(--serif);
+}
+
+.brand-hero-copy .section-label { margin: 0 0 1.25rem; color: var(--gold-soft); }
+.brand-hero-copy h1 { margin: 0; font-size: clamp(2.7rem, 7vw, 6.5rem); font-weight: 400; letter-spacing: 0.03em; line-height: 1.08; }
+.brand-hero-copy > p:not(.section-label) { margin: 1.15rem 0 1.8rem; color: rgba(249, 246, 238, 0.78); font-size: clamp(0.95rem, 1.6vw, 1.25rem); line-height: 1.85; }
+.brand-hero-copy .btn { min-width: 9.5rem; text-align: center; }
+
+@media (max-width: 700px) {
+  .brand-hero { min-height: min(88svh, 760px); }
+  .brand-hero-video { object-position: 52% center; }
+  .brand-hero-copy { bottom: clamp(2.5rem, 10vw, 4rem); left: 1.25rem; right: 1.25rem; }
+  .brand-hero-copy .section-label { margin-bottom: 0.9rem; font-size: 0.72rem; }
+  .brand-hero-copy h1 { font-size: clamp(2.25rem, 11vw, 4rem); }
+  .brand-hero-copy > p:not(.section-label) { margin: 0.9rem 0 1.35rem; font-size: 0.94rem; line-height: 1.7; }
+  .brand-hero-copy .btn { width: min(100%, 13rem); }
+}
+
 * {
   box-sizing: border-box;
 }
