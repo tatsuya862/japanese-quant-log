@@ -81,7 +81,6 @@ function render() {
   const heads = byId("days");
   const times = byId("slots");
   heads.replaceChildren(heads.firstElementChild);
-  let weekTotal = 0;
   days.forEach((date, index) => {
     const th = document.createElement("th");
     th.scope = "col";
@@ -94,10 +93,9 @@ function render() {
     monthDay.className = "day-date";
     monthDay.textContent = (date.getMonth() + 1) + "/" + date.getDate();
     const dayTotal = Object.keys(week.slots).filter(key => key.startsWith(index + "-") && getSlot(week, key)?.kind === "space").length * 2;
-    weekTotal += dayTotal;
     const summary = document.createElement("small");
     summary.className = dayTotal ? "day-summary day-has-space" : "day-summary";
-    summary.textContent = "余白 " + dayTotal + "h";
+    summary.textContent = dayTotal + "h";
     th.append(day, monthDay, summary);
     heads.append(th);
   });
@@ -131,12 +129,6 @@ function render() {
           title.textContent = slot.title;
           button.append(title);
         }
-      } else {
-        const placeholder = document.createElement("span");
-        placeholder.className = "empty";
-        placeholder.textContent = "＋";
-        placeholder.setAttribute("aria-hidden", "true");
-        button.append(placeholder);
       }
       button.addEventListener("click", () => editSlot(key, date, hour));
       cell.append(button);
@@ -146,9 +138,7 @@ function render() {
   }
   sheet.classList.toggle("show-early", showEarly);
   sheet.classList.toggle("has-early", hasEarlyEntries(week));
-  byId("early").checked = showEarly;
   byId("week-range").textContent = dateRange.formatRange(monday, days[6]);
-  byId("total").textContent = weekTotal;
 }
 
 function changeWeek(date) {
@@ -185,10 +175,6 @@ function finishEdit(message) {
 byId("previous").addEventListener("click", () => changeWeek(moveDate(monday, -7)));
 byId("current").addEventListener("click", () => changeWeek(new Date()));
 byId("next").addEventListener("click", () => changeWeek(moveDate(monday, 7)));
-byId("early").addEventListener("change", (event) => {
-  showEarly = event.target.checked;
-  sheet.classList.toggle("show-early", showEarly);
-});
 byId("print").addEventListener("click", () => window.print());
 kindInput.addEventListener("change", syncEditor);
 entryInput.addEventListener("input", () => entryInput.setCustomValidity(""));

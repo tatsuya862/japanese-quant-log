@@ -5392,6 +5392,8 @@ h3 {
 .sample-item img { display: block; width: min(100%, 360px); max-height: 420px; object-fit: contain; object-position: top center; justify-self: center; }
 .sample-item h2 { margin: 0 0 .5rem; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 400; }
 .sample-item p { margin: 0; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.25rem); }
+.sample-try-button { display: inline-flex; align-items: center; min-height: 44px; margin-top: .75rem; padding: .4rem .8rem; color: #080806; background: var(--gold-soft); border: 1px solid var(--gold-soft); text-decoration: none; }
+.sample-try-button:hover { color: var(--gold-soft); background: transparent; }
 .sample-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; padding: 5rem 1.5rem; }
 .sample-contact a { display: inline-flex; min-width: 240px; justify-content: center; padding: 1rem 2.5rem; color: #080806; background: var(--gold-soft); border: 1px solid var(--gold-soft); text-decoration: none; letter-spacing: .12em; font-size: 1.1rem; transition: background .2s, color .2s; }
 .sample-contact a:hover { color: var(--gold-soft); background: transparent; }

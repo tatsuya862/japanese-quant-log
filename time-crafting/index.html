@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#030404">
   <meta name="description" content="週のはじめに、A4横一枚で月曜から日曜までの予定を組み、余白を確保する。Quant Logのタイムクラフティング。">
   <title>タイムクラフティング | Quant Log</title>
-  <link rel="stylesheet" href="./style.css">
-  <script src="./craft.js" defer></script>
+  <link rel="stylesheet" href="./style.css?v=20261209-controls">
+  <script src="./craft.js?v=20261209-controls" defer></script>
 </head>
 <body>
   <main class="planner" id="planner" aria-labelledby="sheet-title">
@@ -15,7 +15,6 @@
     <div class="sheet" id="sheet">
       <header class="sheet-head">
         <p class="week-range" id="week-range" aria-live="polite"></p>
-        <p class="white-total">余白 <strong id="total">0</strong> 時間</p>
       </header>
       <div class="toolbar">
         <div class="week-controls" aria-label="表示する週">
@@ -24,7 +23,6 @@
           <button type="button" class="icon-button" id="next" aria-label="次の週"><i aria-hidden="true"></i></button>
         </div>
         <div class="sheet-controls">
-          <label for="early"><input id="early" type="checkbox"> 深夜・早朝も表示</label>
           <button type="button" class="primary" id="print">A4横で印刷</button>
         </div>
       </div>

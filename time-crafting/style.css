@@ -37,13 +37,9 @@ h1::before, h1::after { content: ""; height: 1px; width: clamp(1.25rem, 10vw, 7r
 .sheet { border: 1px solid var(--line); background: var(--surface); padding: clamp(.8rem, 2.1vw, 1.7rem); }
 .sheet-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .15rem 1rem; margin-bottom: .7rem; }
 .week-range { font-size: clamp(1.12rem, 2.8vw, 1.65rem); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
-.white-total { color: var(--muted); white-space: nowrap; }
-.white-total strong { color: var(--gold-light); font-size: 1.65rem; line-height: 1; font-weight: 400; font-variant-numeric: tabular-nums; }
 .toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .55rem; margin-bottom: .85rem; }
 .week-controls, .sheet-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; }
 .sheet-controls { gap: .85rem; }
-.sheet-controls label { display: flex; align-items: center; gap: .3rem; color: var(--muted); font-size: .9rem; }
-.sheet-controls input { accent-color: var(--gold); width: 1.02rem; height: 1.02rem; margin: 0; }
 .toolbar button, .editor-actions button {
   min-height: 2.6rem; padding: .3rem .85rem; border: 1px solid var(--line); background: transparent;
   color: var(--text); font-size: .94rem; border-radius: 0;
@@ -83,7 +79,6 @@ td[data-kind="priority"] { background: #2b2114; }
 td[data-kind="life"] { background: #211c20; }
 td[data-kind="space"] { background: #332818; }
 [data-kind="space"] .slot-tag { margin: 0; color: var(--gold-light); font-size: .94rem; }
-.empty { display: block; text-align: center; color: #9b8560; }
 .sheet:not(.show-early) .early { display: none; }
 .save-note { margin: .42rem 0 0; color: var(--muted); font-size: .9rem; }
 .save-note:empty { margin: 0; }
@@ -110,13 +105,13 @@ dialog select {
 @media print {
   :root { color-scheme: light; }
   body { background: white; color: #171410; font-size: 9pt; }
-  .toolbar, .save-note, dialog, .empty, noscript { display: none !important; }
+  .toolbar, .save-note, dialog, noscript { display: none !important; }
   .planner { width: 100%; margin: 0; padding: 0; }
   h1 { color: #171410; font-size: 16pt; margin: 0 0 2mm; }
   h1::before, h1::after { display: none; }
   .sheet { padding: 0; border: 0; background: white; break-inside: avoid; }
   .sheet-head { margin-bottom: 2mm; }
-  .week-range, .white-total, .white-total strong { color: #171410; font-size: 10pt; }
+  .week-range { color: #171410; font-size: 10pt; }
   .table-scroll { overflow: visible; border-color: #939087; }
   table { min-width: 0; width: 100%; background: white; }
   .time-col { width: 19mm; }
