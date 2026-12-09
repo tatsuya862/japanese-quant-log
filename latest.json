@@ -1,6 +1,11 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "lives": [
+    {
+      "title": "Quant Log by Tatsuya is live!",
+      "url": "https://www.youtube.com/watch?v=afETiVK2a_Y",
+      "published": "2026-12-08T20:57:33+00:00"
+    },
     {
       "title": "【AI】20代必見_建設業のAI導入事例、失敗する企業はこれが多い_成功実例_出典・根拠. 船井総合研究所による建設業AI活用分析",
       "url": "https://www.youtube.com/watch?v=tJCTY5-3bxs",
@@ -10,11 +15,6 @@
       "title": "【2027年】20代へ‗狙い目の転職業種はM＆A、睡眠ビジネス‗縮小産業はTatsuyaがよく買うあれ‗各研究所のデータから考察Gemini",
       "url": "https://www.youtube.com/watch?v=9BzmX3YkGwY",
       "published": "2026-12-06T18:49:37+00:00"
-    },
-    {
-      "title": "【無料記事開始】20代へ_AI普及で新卒採用減る見込み_マイナビ調査‗他、2026年ニュース2選／今日からできる対策2選",
-      "url": "https://www.youtube.com/watch?v=MMF8rcxj9hA",
-      "published": "2026-12-06T12:21:50+00:00"
     }
   ],
   "reusedLives": false,
@@ -30,6 +30,26 @@
       "published": "2026-12-07T21:20:42+00:00"
     },
     {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "major": false,
+      "official": false,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-12-08T15:01:22+00:00"
+    },
+    {
+      "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+      "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/",
+      "source": "InfoQ",
+      "major": false,
+      "official": false,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-12-08T09:30:00+00:00"
+    },
+    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
@@ -38,16 +58,6 @@
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-05T09:00:00+00:00"
-    },
-    {
-      "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
-      "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/",
-      "source": "InfoQ",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-04T14:33:00+00:00"
     }
   ]
 }
