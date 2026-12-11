@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>小さなバーのAI活用｜国内の成功2例と予約対応の失敗1例 | Quant Log by Tatsuya</title>
+  <meta name="description" content="赤坂のバーのQR注文、大阪のバールのAI電話受付、居酒屋で起きた予約電話のトラブルを比較。スナック向けの音声台帳の試作も紹介します。">
+  <link rel="canonical" href="https://tatsuya862.github.io/japanese-quant-log/2026-12-11-bar-ai-cases.html">
+  <link rel="icon" type="image/png" href="assets/favicon_16x16.png">
+  <link rel="stylesheet" href="styles.css?v=20261206-live-article">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RB2ZGN11KY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RB2ZGN11KY');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Quant Log by Tatsuya">
+      <span class="brand-main">Quant Log</span>
+      <span class="brand-sub">by Tatsuya</span>
+    </a>
+    <a class="text-link" href="articles.html">記事一覧</a>
+  </header>
+
+  <main class="interest-page">
+    <article class="interest-hero">
+      <p class="section-label"><time datetime="2026-12-11">2026年12月11日</time> YouTubeライブ記事</p>
+      <h1>小さなバーのAI活用｜国内の成功2例と予約対応の失敗1例</h1>
+      <div class="interest-panel">
+        <p>注文を伝えるための往復や、営業中の電話対応が減れば、目の前のお客さまに使える時間が増えます。2026年に国内で公表された3例から、店の負担が減る仕組みと、逆に増える仕組みを見ていきます。</p>
+      </div>
+
+      <section class="doc-panel" aria-labelledby="qr">
+        <h2 id="qr">成功例1　赤坂のバーが個室用QR注文画面を自作</h2>
+        <p>東京都港区赤坂の「BAR エスパスラシュラン」の橋本剛さんは、2026年10月4日公開のポッドキャストで、ChatGPTなどを使い、個室用のQR注文画面を自作した経緯を紹介しました。開発途中で行き詰まった際は、SNSで得た助言が完成につながりました。</p>
+        <p>個室からの注文はカウンターのプリンターに届きます。番組をまとめたPodcastTimesによると、呼び鈴が鳴らなくなり、一人で営業する際の移動負担が軽くなったと橋本さんは説明しています。AIは開発に使われ、営業中はQR画面が注文を伝えます。削減時間と導入費の実測値は確認できませんでした。</p>
+        <p><a href="https://bar-espacerassurants.com/style07.aspx">店舗公式の店舗情報</a> ／ <a href="https://podcasttimes.jp/articles/10256">ポッドキャスト第111回の配信ページ・記事</a></p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="phone">
+        <h2 id="phone">成功例2　大阪のバールが電話の一次受付をAIに任せる</h2>
+        <p>大阪市の「中崎バール Switch」では、接客の合間にスタッフが電話を受けていました。導入後はAIが一次受付を担い、翌日以降の予約はWebへ案内します。当日の予約や団体利用の相談はスタッフにつなぎます。</p>
+        <p>提供会社ロカオプが9月15日に公表した事例では、7月の着信は546件。店舗は電話対応の手間が体感で3〜5割程度減ったと回答しています。着信546件は全着信の件数で、3〜5割はスタッフの体感値です。</p>
+        <p><a href="https://prtimes.jp/main/html/rd/p/000000127.000040797.html">ロカオプの公表資料</a> ／ <a href="https://callcenter-japan.com/article/9403/1/">コールセンタージャパンの報道</a> ／ <a href="https://prtimes.jp/main/html/rd/p/000000130.000040797.html">ロカオプの運用解説</a></p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="failure">
+        <h2 id="failure">失敗例　予約代行のAI電話で居酒屋の仕込みが中断</h2>
+        <p>6月24日のFNN報道によると、東京・江東区の居酒屋「東陽町 七厘家」では、外部の予約代行サービス「オートリザーブ」から自動音声の着信が繰り返されました。店主は仕込みを中断して応答する負担を訴え、店は電話の着信音を切って営業していました。</p>
+        <p>店が選んで導入した仕組みとは条件が異なります。この事例で起きたのは、予約を便利にするための自動化が、受け手の店に対応の手間を発生させたことです。</p>
+        <p><a href="https://www.fnn.jp/articles/-/1064623?display=full">FNNの店舗取材</a> ／ <a href="https://www.itmedia.co.jp/business/articles/2607/10/news010_2.html">ITmediaの追加報道</a></p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="notes">
+        <h2 id="notes">スナック向けの試作　閉店後のメモを音声で台帳へ</h2>
+        <p>4月1日に公開された試作では、LINEで送った音声をMake経由で受け取り、Whisperで文字に起こし、ChatGPTで項目を抽出してGoogleスプレッドシートへ登録しました。テキスト入力にも対応しています。公開された検証範囲は台帳への登録までです。「約10分」「約10秒」は記事中の例示で、店舗での継続運用による測定値や再来店率は示されていません。</p>
+        <p><a href="https://note.com/magic_violet2332/n/n8402d8d38f41">開発者による試作・検証記録</a></p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="takeaway">
+        <h2 id="takeaway">アプリ提案では、店の手間がどこで減るかを見る</h2>
+        <p>QR注文は注文を取りに行く往復を減らし、電話の一次受付はスタッフが応答する着信を減らします。閉店後のメモを提案するなら、話す時間に加え、台帳の確認・修正にかかる時間まで含めて比較すると、店にとっての効果を判断できます。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="checks">
+        <h2 id="checks">事実確認の記録</h2>
+        <ol>
+          <li>店舗公式情報と番組の配信ページを照合し、赤坂の店舗と10月4日公開のQR注文エピソードを確認。</li>
+          <li>提供会社の発表と業界媒体を照合し、大阪の店舗の稼働、着信件数、負担軽減が体感値であることを確認。</li>
+          <li>開発者の実装手順と検証範囲を確認し、台帳への登録までを試作の成果として記載。</li>
+          <li>失敗の候補資料と飲食店への取材報道を確認し、店名と具体的な負担が取材で示された予約電話の事例を採用。</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
