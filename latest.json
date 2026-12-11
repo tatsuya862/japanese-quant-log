@@ -1,8 +1,13 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "lives": [
     {
-      "title": "Quant Log by Tatsuya is live!",
+      "title": "【AI】バー経営者必見_都内個人経営の成功事例_独自AI構築で負担を減らす_クオンツログサービスとの接点",
+      "url": "https://www.youtube.com/watch?v=yYQbL9irWEA",
+      "published": "2026-12-11T01:08:56+00:00"
+    },
+    {
+      "title": "【AI】国内酒販業者のAI導入事例",
       "url": "https://www.youtube.com/watch?v=afETiVK2a_Y",
       "published": "2026-12-08T20:57:33+00:00"
     },
@@ -10,44 +15,59 @@
       "title": "【AI】20代必見_建設業のAI導入事例、失敗する企業はこれが多い_成功実例_出典・根拠. 船井総合研究所による建設業AI活用分析",
       "url": "https://www.youtube.com/watch?v=tJCTY5-3bxs",
       "published": "2026-12-07T13:09:11+00:00"
-    },
-    {
-      "title": "【2027年】20代へ‗狙い目の転職業種はM＆A、睡眠ビジネス‗縮小産業はTatsuyaがよく買うあれ‗各研究所のデータから考察Gemini",
-      "url": "https://www.youtube.com/watch?v=9BzmX3YkGwY",
-      "published": "2026-12-06T18:49:37+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
     {
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
       "source": "AWS",
       "major": true,
       "official": true,
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-07T21:20:42+00:00"
+      "published": "2026-12-10T18:52:09+00:00"
     },
     {
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review",
-      "major": false,
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "major": true,
       "official": false,
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-09T14:22:13+00:00"
+      "published": "2026-12-10T15:05:52+00:00"
     },
     {
-      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
-      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
       "source": "InfoQ",
       "major": false,
       "official": false,
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-09T14:08:00+00:00"
+      "published": "2026-12-11T09:00:00+00:00"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "major": false,
+      "official": false,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-12-10T13:00:00+00:00"
+    },
+    {
+      "title": "The case against a zero-sum AI race",
+      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+      "source": "Rest of World",
+      "major": false,
+      "official": false,
+      "topic": "現場のAI導入",
+      "reason": "AIを現場で使うときの手順や障害を考える材料。",
+      "published": "2026-12-10T11:00:00+00:00"
     }
   ]
 }
