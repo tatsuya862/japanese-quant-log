@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>生成AIの進化を原理で読む｜起源から2026年末、数年後の予測 | Quant Log by Tatsuya</title>
+  <meta name="description" content="生成AIを、ルール記述から確率分布の学習へというパラダイムシフト、注意機構、エージェント、世界モデルの原理から整理します。">
+  <link rel="canonical" href="https://tatsuya862.github.io/japanese-quant-log/2026-12-12-generative-ai-principles.html">
+  <link rel="icon" type="image/png" href="assets/favicon_16x16.png">
+  <link rel="stylesheet" href="styles.css?v=20261212-live-article">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RB2ZGN11KY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RB2ZGN11KY');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Quant Log by Tatsuya">
+      <span class="brand-main">Quant Log</span>
+      <span class="brand-sub">by Tatsuya</span>
+    </a>
+    <a class="text-link" href="articles.html">記事一覧</a>
+  </header>
+
+  <main class="interest-page">
+    <article class="interest-hero">
+      <p class="section-label"><time datetime="2026-12-12">2026年12月12日</time> YouTubeライブ記事</p>
+      <h1>生成AIの進化を原理で読む｜起源から2026年末、数年後の予測</h1>
+      <div class="interest-panel">
+        <p>生成AIの本質は、プログラムを人間が細かく書く方法から、データの確率的な構造を学び、未知の出力を生成する方法への移行です。今日は年表だけでなく、何が変わると能力が伸びるのか、どこから先がまだ予測なのかを分けて整理します。</p>
+      </div>
+
+      <section class="doc-panel" aria-labelledby="principles">
+        <h2 id="principles">1　進化を支えた三つの原理</h2>
+        <h3>確率的予測</h3>
+        <p>情報理論以降、過去の文脈から次に現れる要素の確率を推定する考え方が、言語処理の基礎になりました。ELIZAのような初期の対話プログラムは人間が用意したパターンに依存していましたが、N-gramなどの統計モデルは言葉のつながりを確率で表しました。生成とは、候補を一つ選ぶ規則を増やすことではなく、条件に応じた分布から出力を得ることです。</p>
+        <h3>分散表現と自己教師あり学習</h3>
+        <p>単語や画像を多次元のベクトルに変換すると、似た使われ方をするものが空間上で近づきます。入力の一部を隠して予測させれば、人間がすべての正解ラベルを付けなくても、データの構造を学習できます。Word2Vec以降の分散表現と自己教師あり学習は、大量データから意味の関係を取り出す道を広げました。</p>
+        <h3>注意機構とスケーリング</h3>
+        <p>2017年のTransformer論文は、文章内の要素同士の関係を注意機構で扱い、従来の再帰や畳み込みに頼らない構成を示しました。並列化しやすい構造と、モデル・データ・計算量を増やしたときの性能変化の研究が、現在の大規模モデルの土台になっています。<a href="https://arxiv.org/abs/1706.03762">Transformerの原論文</a></p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="now">
+        <h2 id="now">2　2026年末の到達点をどう読むか</h2>
+        <p>現在の進歩は、文章を返すチャットから、複数の手順を計画して道具を使うエージェントへ広がっています。OpenAIは2026年に、エージェントがブラウザーや専門ソフトを操作し、作業結果を検証する方向を公表しました。ここで重要なのは、画面をクリックできること自体ではなく、目的、制約、例外を保ったまま長い手順を完了できるかです。<a href="https://openai.com/index/advancing-computer-use-with-ironclad/">OpenAIのComputer Use研究</a>・<a href="https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use?site_locale=en">Agents APIのComputer Use</a></p>
+        <p>テキスト・画像・音声・動画を扱うマルチモーダル化や、端末内で動く小型モデルの使い分けも進んでいます。ただし「すべてのモデルが単一モデルで統合された」「特定のオープンウェイト比率が6割を超えた」といった広い数値の断定は、今回確認した一次資料だけでは支えられません。製品名や市場シェアは、出典と時点をそろえて別に検証する必要があります。</p>
+        <p>実務で見るべき指標は、モデルの名前ではありません。入力を理解できたか、必要な道具を選べたか、途中の失敗を検出できたか、最後に人間が検証できる記録を残したかです。AIが作業を代行しても、承認や公開などの責任まで自動的に移るわけではありません。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="future">
+        <h2 id="future">3　2027〜2030年の予測は、予測として扱う</h2>
+        <p>数年後については、専門家の見解が分かれています。AnthropicのDario Amodei氏は、2026年末から2027年に強力なAIが現れる可能性を示し、その説明には人間のデジタル作業を操作する能力も含まれています。これは企業の予測であり、到来を確定する証拠ではありません。<a href="https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan">Anthropicの提言</a></p>
+        <p>一方、Yann LeCun氏が提案してきたJEPAは、画素やトークンをそのまま再現するより、世界の状態を抽象表現として予測する方向を示します。世界モデルが実用化すれば、エージェントは複数の行動の結果を想像してから計画できる可能性があります。これは研究の方向性であり、汎用的な世界理解が完成したことを意味しません。<a href="https://ai.meta.com/blog/yann-lecun-ai-model-i-jepa">MetaのI-JEPA解説</a></p>
+        <p>AGIの到来年、科学的発見の自律化、ノーベル賞級の能力といった予測は、発言者の定義と前提を添えて読むべきです。未来を当てることより、どの能力が観測されたら予測を更新するかを先に決める方が、仕事や投資の判断には役立ちます。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="quant-log">
+        <h2 id="quant-log">4　仕事に戻すときの問い</h2>
+        <p>AIを導入する前に、直近の一件を「入力が届く」「判断する」「道具を操作する」「確認して引き渡す」に分解します。どこで止まり、どの情報が不足し、例外が何件あるかを測ります。既存の連絡手段や表計算で足りるなら、先に手順を整えます。制作が必要な場合も、根本の詰まりを確かめる最小機能から始めます。</p>
+        <p>生成AIの進化を追う目的は、流行の名前を覚えることではありません。確率的な予測、表現の学習、注意機構、行動と検証という成立条件を分ければ、次の新製品が現れても、何が実際に変わったのかを判断できます。</p>
+      </section>
+
+      <section class="doc-panel" aria-labelledby="sources">
+        <h2 id="sources">出典と留保</h2>
+        <ol>
+          <li>Transformerの原論文、MetaのI-JEPA解説、Anthropicの提言、OpenAIのComputer Use関連資料を確認しました。</li>
+          <li>ELIZA、N-gram、Word2Vec、スケーリング則の位置付けは技術史の要約です。個別の発明者や年を網羅する資料ではありません。</li>
+          <li>2026年末の製品名、モデル世代、市場シェア、AGIの時期は、確認できた公表資料の範囲を超えて断定していません。</li>
+        </ol>
+      </section>
+
+      <p><a class="text-link" href="index.html">ホームへ戻る</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>©2026 Quant Log by Tatsuya</p>
+    <p class="footer-links">
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="legal.html">特定商取引法に基づく表記</a>
+    </p>
+  </footer>
+</body>
+</html>
