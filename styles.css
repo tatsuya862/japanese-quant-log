@@ -5100,124 +5100,35 @@ h3 {
 .service-hero-actions p { margin: 0; color: var(--muted); font-size: 0.85rem; }
 .service-hero-actions .service-hero-price { color: var(--gold-soft); font-family: var(--serif); font-size: 1.5rem; }
 
-.home-demand-poll {
+.home-free-article {
+  display: flex;
+  justify-content: center;
   padding: 0.55rem clamp(0.65rem, 3vw, 2rem);
   border-bottom: 1px solid var(--line);
   background: #120f0a;
 }
 
-.home-demand-poll-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+.home-free-article-link {
+  display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  max-width: 1080px;
-  margin-inline: auto;
-}
-
-.home-demand-poll-question:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
-  gap: 0.45rem 1.15rem;
-}
-
-.home-demand-poll-question h2 {
-  margin: 0;
-  font-size: 1.0625rem;
-  font-weight: 600;
-  text-align: center;
-}
-
-.home-demand-poll-choices {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.35rem;
-}
-
-.home-demand-poll-choices .home-demand-article-link--direct {
-  margin-left: 0.8rem;
-}
-
-.home-demand-poll button,
-.home-demand-article-link {
   min-height: 44px;
   padding: 0.2rem 0.65rem;
   border: 1px solid var(--line);
   border-radius: 3px;
-  background: transparent;
   color: var(--text);
-  font: inherit;
   font-size: 0.9375rem;
-  cursor: pointer;
+  text-decoration: none;
 }
 
-.home-demand-poll button:hover,
-.home-demand-article-link:hover {
+.home-free-article-link:hover {
   border-color: var(--gold-soft);
   background: #291f0d;
 }
 
-.home-demand-poll button:focus-visible,
-.home-demand-article-link:focus-visible {
+.home-free-article-link:focus-visible {
   outline: 2px solid var(--gold-soft);
   outline-offset: 2px;
-}
-
-.home-demand-poll button.home-demand-poll-close {
-  align-self: start;
-  min-width: 44px;
-  border-color: transparent;
-  font-size: 1.25rem;
-  line-height: 1;
-}
-
-.home-demand-poll-thanks {
-  margin: 0;
-  font-size: 1rem;
-  text-align: center;
-}
-
-.home-demand-article-link:not([hidden]) {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-}
-
-.home-demand-article-link--direct {
-  background: #120f0a;
-}
-
-@media (max-width: 560px) {
-  .home-demand-poll button,
-  .home-demand-article-link {
-    padding-inline: 0.3rem;
-    font-size: 0.8rem;
-  }
-
-  .home-demand-poll-choices .home-demand-article-link--direct {
-    margin-left: 0.45rem;
-  }
-}
-
-@media (max-width: 340px) {
-  .home-demand-poll button,
-  .home-demand-article-link {
-    min-height: 38px;
-    padding-inline: 0.15rem;
-    font-size: 0.65rem;
-  }
-
-  .home-demand-poll-choices {
-    gap: 0.2rem;
-  }
-
-  .home-demand-poll-choices .home-demand-article-link--direct {
-    margin-left: 0.25rem;
-  }
 }
 
 .wine-feature {

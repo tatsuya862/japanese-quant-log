@@ -14,7 +14,7 @@
     gtag('config', 'G-RB2ZGN11KY');
   </script>
   <link rel="icon" type="image/png" href="assets/favicon_16x16.png">
-  <link rel="stylesheet" href="styles.css?v=20261206-live-article">
+  <link rel="stylesheet" href="styles.css?v=20261212-free-article">
 </head>
 <body class="membership-page service-page">
   <header class="site-header membership-header">
@@ -44,24 +44,9 @@
   </header>
 
   <main>
-    <section class="home-demand-poll" id="home-demand-poll" aria-label="ひとことアンケート" data-article-url="2026-12-06-ai-it-news.html" hidden>
-      <div class="home-demand-poll-inner">
-        <div class="home-demand-poll-question" id="home-demand-poll-question">
-          <h2 id="home-demand-poll-title">減らしたい手間は？</h2>
-          <div class="home-demand-poll-choices" role="group" aria-labelledby="home-demand-poll-title">
-            <button type="button" data-poll-choice="work">仕事</button>
-            <button type="button" data-poll-choice="personal">私生活</button>
-            <button type="button" data-poll-choice="none">特にない</button>
-            <a class="home-demand-article-link home-demand-article-link--direct" id="home-demand-article-direct" hidden>無料記事はこちら</a>
-          </div>
-        </div>
-        <p class="home-demand-poll-thanks" id="home-demand-poll-thanks" tabindex="-1" hidden>
-          <span>ご回答ありがとうございます。</span>
-          <a class="home-demand-article-link" id="home-demand-poll-article" hidden>無料記事はこちら</a>
-        </p>
-        <button class="home-demand-poll-close" type="button" aria-label="アンケートを閉じる">×</button>
-      </div>
-    </section>
+    <div class="home-free-article">
+      <a class="home-free-article-link" id="home-free-article-link" href="2026-12-06-ai-it-news.html?article_entry=home_button">無料記事はこちら</a>
+    </div>
 
     <section class="brand-hero" id="hero" aria-label="Quant Logの考え方">
       <video class="brand-hero-video" autoplay muted loop playsinline preload="auto" poster="assets/wine-site-screenshot.png" aria-hidden="true">
@@ -175,92 +160,37 @@
   </footer>
   <script>
     (() => {
-      const poll = document.getElementById("home-demand-poll");
-      const question = document.getElementById("home-demand-poll-question");
-      const thanks = document.getElementById("home-demand-poll-thanks");
-      const articleUrl = poll.dataset.articleUrl.trim();
-      const articleLink = document.getElementById("home-demand-poll-article");
-      const directArticleLink = document.getElementById("home-demand-article-direct");
-      if (articleUrl) {
-        const destination = new URL(articleUrl, document.baseURI);
-        destination.searchParams.set("article_entry", "poll_answer");
-        articleLink.href = destination.href;
-        articleLink.hidden = false;
-        destination.searchParams.set("article_entry", "skip_poll");
-        directArticleLink.href = destination.href;
-        directArticleLink.hidden = false;
-        thanks.querySelector("span").hidden = true;
-        articleLink.addEventListener("click", () => {
-          window.gtag?.("event", "demand_poll_article_click", { link_url: articleLink.href });
-        });
-      }
-      const storageKey = "quant-log-home-demand-poll-v1";
-      const readState = () => {
-        try {
-          return sessionStorage.getItem(storageKey);
-        } catch {
-          return null;
-        }
-      };
-      let state = readState();
-      const isFinished = (value) => value === "answered" || value === "dismissed";
-      if (isFinished(state)) return;
-
+      const articleLink = document.getElementById("home-free-article-link");
+      let viewed = false;
+      let clicked = false;
       let observer;
-      const saveState = (value) => {
-        state = value;
-        try {
-          sessionStorage.setItem(storageKey, value);
-        } catch {
-          // The current page still prevents duplicate responses without storage.
-        }
-      };
+
       const recordView = () => {
-        if (state) return;
-        saveState("viewed");
+        if (viewed) return;
+        viewed = true;
         observer?.disconnect();
-        window.gtag?.("event", "demand_poll_view");
+        window.gtag?.("event", "free_article_button_view");
+      };
+      const recordClick = () => {
+        if (clicked) return;
+        recordView();
+        clicked = true;
+        window.gtag?.("event", "free_article_button_click", { link_url: articleLink.href });
       };
 
-      poll.addEventListener("click", (event) => {
-        const choice = event.target.closest("button[data-poll-choice]");
-        if (!choice || isFinished(state)) return;
-        recordView();
-        saveState("answered");
-        window.gtag?.("event", "demand_poll_answer", { poll_choice: choice.dataset.pollChoice });
-        directArticleLink.hidden = true;
-        thanks.hidden = false;
-        (articleUrl ? articleLink : thanks).focus({ preventScroll: true });
-        question.hidden = true;
-      });
-      poll.querySelector(".home-demand-poll-close").addEventListener("click", () => {
-        recordView();
-        if (state !== "answered") saveState("dismissed");
-        poll.hidden = true;
-        directArticleLink.hidden = !articleUrl;
-        (articleUrl ? directArticleLink : document.querySelector(".wine-feature-actions a"))?.focus({ preventScroll: true });
-      });
-      window.addEventListener("pageshow", (event) => {
-        if (!event.persisted) return;
-        const restoredState = readState();
-        if (!restoredState) return;
-        state = restoredState;
-        observer?.disconnect();
-        if (isFinished(state)) {
-          poll.hidden = true;
-          directArticleLink.hidden = !articleUrl;
-        }
+      articleLink.addEventListener("click", recordClick);
+      articleLink.addEventListener("auxclick", (event) => {
+        if (event.button === 1) recordClick();
       });
 
-      poll.hidden = false;
-      if (state || !("IntersectionObserver" in window)) return;
+      if (!("IntersectionObserver" in window)) return;
       observer = new IntersectionObserver(([entry]) => {
         if (!document.hidden && entry.intersectionRatio >= 0.5) recordView();
       }, { threshold: 0.5 });
       const observeWhenVisible = () => {
-        if (document.hidden || state || poll.hidden) return;
-        observer.unobserve(poll);
-        observer.observe(poll);
+        if (document.hidden || viewed) return;
+        observer.unobserve(articleLink);
+        observer.observe(articleLink);
       };
       document.addEventListener("visibilitychange", observeWhenVisible);
       observeWhenVisible();
