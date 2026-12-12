@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "lives": [
+    {
+      "title": "【AI】20代へ_AI業界トップが語る数年後の到達点_その他",
+      "url": "https://www.youtube.com/watch?v=xXivpam8Gdc",
+      "published": "2026-12-12T05:08:02+00:00"
+    },
     {
       "title": "【AI】バー経営者必見_都内個人経営の成功事例_独自AI構築で負担を減らす_クオンツログサービスとの接点",
       "url": "https://www.youtube.com/watch?v=yYQbL9irWEA",
-      "published": "2026-12-11T01:08:56+00:00"
+      "published": "2026-12-11T17:36:41+00:00"
     },
     {
       "title": "【AI】国内酒販業者のAI導入事例",
       "url": "https://www.youtube.com/watch?v=afETiVK2a_Y",
       "published": "2026-12-08T20:57:33+00:00"
-    },
-    {
-      "title": "【AI】20代必見_建設業のAI導入事例、失敗する企業はこれが多い_成功実例_出典・根拠. 船井総合研究所による建設業AI活用分析",
-      "url": "https://www.youtube.com/watch?v=tJCTY5-3bxs",
-      "published": "2026-12-07T13:09:11+00:00"
     }
   ],
   "reusedLives": false,
@@ -38,36 +38,6 @@
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
       "published": "2026-12-10T15:05:52+00:00"
-    },
-    {
-      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
-      "source": "InfoQ",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-11T09:00:00+00:00"
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-10T13:00:00+00:00"
-    },
-    {
-      "title": "The case against a zero-sum AI race",
-      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
-      "source": "Rest of World",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-10T11:00:00+00:00"
     }
   ]
 }
