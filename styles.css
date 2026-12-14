@@ -5258,6 +5258,7 @@ h3 {
 
 .philosophy-page .profile > h2 {
   margin: 0 0 1.5rem;
+  color: var(--gold-soft);
   font-size: clamp(2rem, 4vw, 3.5rem);
 }
 
@@ -5303,11 +5304,11 @@ h3 {
 
 .philosophy-page .profile-qualification h3 {
   margin: 0;
+  color: #fff;
   font-size: clamp(1.35rem, 2.5vw, 2rem);
   line-height: 1.45;
 }
 
-.philosophy-page .profile-qualification strong { color: var(--gold-soft); }
 .philosophy-page .profile-qualification p { margin: 0.65rem 0 0; color: var(--muted); }
 
 .philosophy-page .profile-qualification figure {
