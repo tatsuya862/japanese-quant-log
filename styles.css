@@ -5102,7 +5102,10 @@ h3 {
 
 .home-free-article {
   display: flex;
+  align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
   padding: 0.55rem clamp(0.65rem, 3vw, 2rem);
   border-bottom: 1px solid var(--line);
   background: #120f0a;
@@ -5129,6 +5132,14 @@ h3 {
 .home-free-article-link:focus-visible {
   outline: 2px solid var(--gold-soft);
   outline-offset: 2px;
+}
+
+.home-free-article-note {
+  color: var(--gold-soft);
+  font-family: var(--serif);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .wine-feature {

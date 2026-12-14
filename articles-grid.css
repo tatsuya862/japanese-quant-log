@@ -2,6 +2,14 @@
   width: min(1180px, 100%);
 }
 
+.article-availability-note {
+  margin: 0 0 1.5rem;
+  color: var(--gold-soft);
+  font-family: var(--serif);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
 .article-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
