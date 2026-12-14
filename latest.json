@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "lives": [
     {
-      "title": "【AI】20代へ_AI業界トップが語る数年後の到達点_その他",
-      "url": "https://www.youtube.com/watch?v=xXivpam8Gdc",
-      "published": "2026-12-12T19:14:38+00:00"
+      "title": "【期間限定案内あり】未経験の40代がAIで稼ぐ共通点は「本業×代行」だった｜労働時間6割減・資料作成10分の1の実例解説",
+      "url": "https://www.youtube.com/watch?v=A-RuZiKllO0",
+      "published": "2026-12-14T04:47:31+00:00"
+    },
+    {
+      "title": "【専門用語なし】高校生でもわかる生成AIの歴史｜1950年代から2026年まで解説／Tatsuyaの比喩も多め",
+      "url": "https://www.youtube.com/watch?v=TJWcFzuN0Xc",
+      "published": "2026-12-13T23:04:57+00:00"
     },
     {
       "title": "【AI実例】職場のAI提案で年200時間削減した30代と、上司に3回却下された決定的な差",
       "url": "https://www.youtube.com/watch?v=nwc4xltGXiY",
-      "published": "2026-12-12T05:12:56+00:00"
-    },
-    {
-      "title": "【AI】バー経営者必見_都内個人経営の成功事例_独自AI構築で負担を減らす_クオンツログサービスとの接点",
-      "url": "https://www.youtube.com/watch?v=yYQbL9irWEA",
-      "published": "2026-12-11T17:36:41+00:00"
+      "published": "2026-12-13T18:07:12+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
     {
-      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "major": true,
+      "official": false,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-10T18:49:39+00:00"
+    },
+    {
+      "title": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+      "url": "https://www.infoq.com/articles/engineering-trust-ai-modernization/",
+      "source": "InfoQ",
+      "major": false,
+      "official": false,
+      "topic": "AI制作・ツール",
+      "reason": "制作や検証のやり方に使える選択肢を確認する材料。",
+      "published": "2026-12-14T09:30:00+00:00"
+    },
+    {
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "source": "Publickey",
+      "major": false,
+      "official": false,
+      "topic": "AI制作・ツール",
+      "reason": "制作や検証のやり方に使える選択肢を確認する材料。",
+      "published": "2026-12-13T15:08:28+00:00"
+    },
+    {
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
       "source": "AWS",
       "major": true,
       "official": true,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-10T18:52:09+00:00"
+      "topic": "AI制作・ツール",
+      "reason": "制作や検証のやり方に使える選択肢を確認する材料。",
+      "published": "2026-12-11T16:12:47+00:00"
     },
     {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "major": true,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-10T15:05:52+00:00"
-    },
-    {
-      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
-      "source": "InfoQ",
+      "title": "AIは体外受精を良くするか？ 期待の裏で「まだ証明されていない」",
+      "url": "https://www.technologyreview.jp/s/396087/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review 日本版",
       "major": false,
       "official": false,
       "topic": "仕事の取捨選択",
       "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
-      "published": "2026-12-11T12:00:00+00:00"
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-10T13:00:00+00:00"
-    },
-    {
-      "title": "The case against a zero-sum AI race",
-      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
-      "source": "Rest of World",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-10T11:00:00+00:00"
+      "published": "2026-12-13T21:40:28+00:00"
     }
   ]
 }
