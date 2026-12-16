@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>配車ダッシュボード｜Quant Log 制作サンプル</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --red: #d00;
+      --text: #333;
+      --line: #d7d7d7;
+      --group-line: #aaa;
+      --gray: #f4f4f4;
+    }
+
+    *, *::before { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      border-top: 5px solid var(--red);
+      background: #fff;
+      color: var(--text);
+      font: 500 16px/1.5 "Times New Roman", "Yu Mincho", "Hiragino Mincho ProN", "YuMincho", serif;
+    }
+
+    .page {
+      max-width: 1664px;
+      margin-inline: auto;
+      padding: clamp(18px, 2vw, 32px) clamp(16px, 2vw, 32px) 12px;
+    }
+
+    .page-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin-bottom: 20px;
+    }
+
+    .recipient {
+      margin: 0 0 3px;
+      font-size: clamp(16px, 1.55vw, 22px);
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(25px, 3.15vw, 48px);
+      line-height: 1.2;
+    }
+
+    .sample {
+      margin: 2px 0 0;
+      border: 1px solid var(--red);
+      padding: 3px 10px;
+      color: #b00;
+      font-size: 0.9375rem;
+      font-weight: 700;
+    }
+
+    .table-scroll { overflow-x: auto; }
+    .table-scroll:focus-visible { outline: 2px solid #b00; outline-offset: 2px; }
+
+    table {
+      width: 100%;
+      min-width: 665px;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: clamp(16px, 1.7vw, 25px);
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: clamp(6px, 0.7vw, 11px) clamp(12px, 2vw, 28px);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    thead { background: var(--gray); }
+    thead th { font-size: clamp(15px, 1.35vw, 20px); }
+    thead th:nth-child(1) { width: 16%; }
+    thead th:nth-child(2) { width: 21%; }
+    thead th:nth-child(3) { width: 25%; }
+    thead th:nth-child(4) { width: 18%; }
+    thead th:nth-child(5) { width: 20%; }
+
+    tbody + tbody tr:first-child > * { border-top: 2px solid var(--group-line); }
+
+    .category {
+      position: relative;
+      padding-left: clamp(19px, 2.65vw, 42px);
+      background: #fdf0f0;
+      font-size: clamp(18px, 2vw, 28px);
+      white-space: nowrap;
+    }
+
+    .category::before {
+      position: absolute;
+      inset: 7px auto 7px 7px;
+      width: 5px;
+      background: var(--red);
+      content: "";
+    }
+
+    .date { text-align: center; }
+    .time { text-align: right; }
+
+    td.date, td.time {
+      font-size: 1.12em;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+    }
+
+    .concept {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px 20px;
+      margin-top: 20px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 9px 18px;
+      background: var(--gray);
+    }
+
+    .concept h2, .concept p { margin: 0; font-size: 1rem; }
+    .concept h2 { font-weight: 700; }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      flex: 1 0 100%;
+      gap: 10px 24px;
+      margin: 4px 0 0;
+      border-top: 1px solid var(--line);
+      padding-top: 9px;
+      font-size: 0.9375rem;
+    }
+
+    .benefits dt { font-weight: 700; }
+    .benefits dd { margin: 2px 0 0; }
+
+    .credit {
+      margin: 7px 0 0;
+      text-align: right;
+      font-size: 0.875rem;
+    }
+
+    @media print {
+      .page { padding: 12px 0 0; }
+      table { min-width: 0; font-size: 12pt; }
+      th, td { padding: 4px 8px; }
+      .category { padding-left: 12px; font-size: 12pt; }
+      tbody { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <p class="recipient">運送業向け</p>
+        <h1 id="dashboard-title">配車ダッシュボード</h1>
+      </div>
+      <p class="sample" id="sample-note">画面サンプル・架空データ</p>
+    </header>
+
+    <div class="table-scroll" role="region" aria-label="配車一覧" tabindex="0">
+      <table aria-labelledby="dashboard-title" aria-describedby="sample-note">
+        <thead>
+          <tr>
+            <th scope="col">区分</th>
+            <th scope="col">ドライバー</th>
+            <th scope="col">配送先</th>
+            <th scope="col" class="date">帰庫予定日</th>
+            <th scope="col" class="time">帰庫予定時刻</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="rowgroup" rowspan="2" class="category">大型</th>
+            <td>佐藤 健</td>
+            <td>名古屋市</td>
+            <td class="date"><time datetime="12-17">12/17</time></td>
+            <td class="time"><time datetime="17:30">17:30</time></td>
+          </tr>
+          <tr>
+            <td>田中 翔</td>
+            <td>さいたま市</td>
+            <td class="date"><time datetime="12-18">12/18</time></td>
+            <td class="time"><time datetime="08:30">08:30</time></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <th scope="rowgroup" rowspan="2" class="category">花</th>
+            <td>高橋 優</td>
+            <td>大田区</td>
+            <td class="date"><time datetime="12-17">12/17</time></td>
+            <td class="time"><time datetime="16:40">16:40</time></td>
+          </tr>
+          <tr>
+            <td>伊藤 亮</td>
+            <td>横浜市</td>
+            <td class="date"><time datetime="12-18">12/18</time></td>
+            <td class="time"><time datetime="06:50">06:50</time></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <th scope="rowgroup" rowspan="2" class="category">地場</th>
+            <td>渡辺 誠</td>
+            <td>松本市</td>
+            <td class="date"><time datetime="12-17">12/17</time></td>
+            <td class="time"><time datetime="14:20">14:20</time></td>
+          </tr>
+          <tr>
+            <td>小林 直</td>
+            <td>安曇野市</td>
+            <td class="date"><time datetime="12-17">12/17</time></td>
+            <td class="time"><time datetime="15:10">15:10</time></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <th scope="rowgroup" rowspan="2" class="category">フリー便</th>
+            <td>中村 海</td>
+            <td>長野市</td>
+            <td class="date"><time datetime="12-17">12/17</time></td>
+            <td class="time"><time datetime="18:10">18:10</time></td>
+          </tr>
+          <tr>
+            <td>山本 蓮</td>
+            <td>甲府市</td>
+            <td class="date"><time datetime="12-18">12/18</time></td>
+            <td class="time"><time datetime="09:15">09:15</time></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="concept" aria-labelledby="concept-title">
+      <h2 id="concept-title">点呼連動の構想とメリット</h2>
+      <p>アルコールチェックと点呼が完了した時点で、配車表に自動反映</p>
+      <dl class="benefits">
+        <div>
+          <dt>配車情報の転記を減らす</dt>
+          <dd>登録済みの配車予定を使い、同じ情報を入力し直す手間を減らします。</dd>
+        </div>
+        <div>
+          <dt>事務所内で運行予定を共有</dt>
+          <dd>ドライバー・配送先・帰庫予定を同じ画面で確認し、電話や口頭での確認を減らします。</dd>
+        </div>
+        <div>
+          <dt>帰庫未確認の便を通知</dt>
+          <dd>帰庫予定から一定時間を過ぎても帰庫が確認できない場合に通知し、状況確認につなげます。</dd>
+        </div>
+      </dl>
+    </section>
+    <footer class="credit">提案・制作　Quant Log</footer>
+  </main>
+</body>
+</html>
