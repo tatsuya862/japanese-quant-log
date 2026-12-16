@@ -2,14 +2,14 @@
   "date": "2026-12-16",
   "lives": [
     {
-      "title": "【日常に潜むチャンス】会社員が使える発想_有名企業の意外に知られていない創業エピソードTOP5",
-      "url": "https://www.youtube.com/watch?v=T_z4ZOHdJB8",
-      "published": "2026-12-15T04:56:12+00:00"
+      "title": "【残酷な現実】先輩の成功体験はもう古い？AIが日本の働き方を壊した3つの決定的な変化",
+      "url": "https://www.youtube.com/watch?v=BbzDDi4Ps38",
+      "published": "2026-12-16T04:58:16+00:00"
     },
     {
       "title": "【AI】30代へ_AI、IQ140超え？ 仕事も暮らしも、どこまで任せられるのか",
       "url": "https://www.youtube.com/watch?v=PzGHS3tU4xM",
-      "published": "2026-12-15T01:21:22+00:00"
+      "published": "2026-12-15T19:22:37+00:00"
     },
     {
       "title": "【期間限定案内あり】未経験の40代がAIで稼ぐ共通点は「本業×代行」だった｜労働時間6割減・資料作成10分の1の実例解説",
@@ -20,6 +20,16 @@
   "reusedLives": false,
   "articles": [
     {
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "source": "AWS",
+      "major": true,
+      "official": true,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-15T16:32:34+00:00"
+    },
+    {
       "title": "医師の新しい副業、自分の「AIクローン」作りは3000ドル稼げる",
       "url": "https://www.technologyreview.jp/s/396188/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "source": "MIT Technology Review 日本版",
@@ -28,16 +38,6 @@
       "topic": "個人の稼ぎ方",
       "reason": "個人がAIで仕事を得る方法や、求められる技能の変化を考える材料。",
       "published": "2026-12-14T21:48:16+00:00"
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google",
-      "major": true,
-      "official": true,
-      "topic": "大手テック",
-      "reason": "大手テック企業の最新動向を確認する枠。",
-      "published": "2026-12-15T15:00:00+00:00"
     }
   ]
 }
