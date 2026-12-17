@@ -53,22 +53,14 @@
   line-height: 1.4;
 }
 
-.article-card--text {
-  display: flex;
-  min-height: 11rem;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.5rem;
-  padding: clamp(1rem, 2.5vw, 1.75rem);
-}
-
-.article-card--text h2 {
-  padding: 0;
+.article-card--summary h2 {
+  padding-bottom: 0.25rem;
   color: var(--gold-soft);
 }
 
-.article-card--text p {
+.article-card--summary p {
   margin: 0;
+  padding: 0 1rem 0.8rem;
   font-size: 0.95rem;
   line-height: 1.6;
 }
