@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "lives": [
     {
       "title": "【残酷な現実】先輩の成功体験はもう古い？AIが日本の働き方を壊した3つの決定的な変化",
       "url": "https://www.youtube.com/watch?v=BbzDDi4Ps38",
-      "published": "2026-12-16T04:58:16+00:00"
+      "published": "2026-12-16T20:09:15+00:00"
     },
     {
       "title": "【AI】30代へ_AI、IQ140超え？ 仕事も暮らしも、どこまで任せられるのか",
@@ -20,14 +20,14 @@
   "reusedLives": false,
   "articles": [
     {
-      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
       "source": "AWS",
       "major": true,
       "official": true,
       "topic": "仕事の取捨選択",
       "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
-      "published": "2026-12-15T16:32:34+00:00"
+      "published": "2026-12-16T20:36:31+00:00"
     },
     {
       "title": "医師の新しい副業、自分の「AIクローン」作りは3000ドル稼げる",
