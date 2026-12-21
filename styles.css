@@ -5309,7 +5309,17 @@ h3 {
 
 .philosophy-page .profile-identity p { margin: 0.35rem 0 0; }
 .philosophy-page .profile-role { color: var(--gold-soft); }
-.philosophy-page .profile-bio > p { margin: 1.35rem 0 0; line-height: 1.9; }
+.philosophy-page .profile-bio > h4 {
+  margin: 1.5rem 0 0.5rem;
+  color: var(--gold-soft);
+  font-size: 1.1rem;
+}
+.philosophy-page .profile-bio > p { margin: 0.65rem 0 0; line-height: 1.9; }
+.philosophy-page .profile-bio > ul {
+  margin: 0.65rem 0 0;
+  padding-inline-start: 1.3em;
+  line-height: 1.9;
+}
 .philosophy-page .profile-qualification { border-color: var(--line); }
 
 .philosophy-page .profile-qualification h3 {
