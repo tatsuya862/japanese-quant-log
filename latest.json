@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "lives": [
     {
-      "title": "【社内提案の味方】銀行が業務を95%削減した裏側と、現場で「PoC死」させない鉄則",
-      "url": "https://www.youtube.com/watch?v=EvMAL5CQmrw",
-      "published": "2026-12-19T23:46:18+00:00"
+      "title": "【AI×株式投資】2ヶ月で＋250万の会社員 vs 資産6割を溶かし掛けた30代。決定的な違いとは？コメントたくさんいただきましたThanks！",
+      "url": "https://www.youtube.com/watch?v=UG6QbVUv6Vw",
+      "published": "2026-12-21T00:08:16+00:00"
     },
     {
       "title": "【注意】良かれと思ってAIを導入したら大失敗？2026年最新のリアルな地獄絵図と「絶対に踏んではいけない地雷」",
@@ -50,14 +50,14 @@
       "published": "2026-12-17T16:07:20+00:00"
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Technology Review",
+      "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+      "source": "South China Morning Post",
       "major": false,
       "official": false,
       "topic": "現場のAI導入",
       "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-16T13:30:00+00:00"
+      "published": "2026-12-21T00:00:18+00:00"
     },
     {
       "title": "This is how smaller nations can check the AI superpowers",
