@@ -1,53 +1,33 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "lives": [
     {
-      "title": "Quant Log is live!",
+      "title": "【失敗ライブ回】調査方法変更に伴い、内容にまとまりがない回です／AIはどこまで天気を当てられる？ 気象予報の仕組みとAIの盲点",
+      "url": "https://www.youtube.com/watch?v=1Am5VvmpsrI",
+      "published": "2026-12-23T00:53:23+00:00"
+    },
+    {
+      "title": "【手取りが変わる?】20代会社員が選挙に行かないと損する理由｜2026年最新「AI×選挙」の裏側／僕らへの使い道の転用",
       "url": "https://www.youtube.com/watch?v=IEjsSmGqSuY",
-      "published": "2026-12-22T03:09:07+00:00"
+      "published": "2026-12-22T18:37:17+00:00"
     },
     {
       "title": "【AI×株式投資】2ヶ月で＋250万の会社員 vs 資産6割を溶かし掛けた30代。決定的な違いとは？コメントたくさんいただきましたThanks！",
       "url": "https://www.youtube.com/watch?v=UG6QbVUv6Vw",
       "published": "2026-12-21T13:07:09+00:00"
-    },
-    {
-      "title": "【注意】良かれと思ってAIを導入したら大失敗？2026年最新のリアルな地獄絵図と「絶対に踏んではいけない地雷」",
-      "url": "https://www.youtube.com/watch?v=BkJ1bWHt7EU",
-      "published": "2026-12-19T17:54:29+00:00"
     }
   ],
   "reusedLives": false,
   "articles": [
     {
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
       "source": "AWS",
       "major": true,
       "official": true,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-21T18:57:41+00:00"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "major": false,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-19T20:43:28+00:00"
-    },
-    {
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/",
-      "source": "InfoQ",
-      "major": true,
-      "official": false,
-      "topic": "現場のAI導入",
-      "reason": "AIを現場で使うときの手順や障害を考える材料。",
-      "published": "2026-12-19T14:17:00+00:00"
+      "topic": "大手テック",
+      "reason": "大手テック企業の最新動向を確認する枠。",
+      "published": "2026-12-22T23:26:22+00:00"
     }
   ]
 }
