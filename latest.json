@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "lives": [
     {
       "title": "【失敗ライブ回】調査方法変更に伴い、内容にまとまりがない回です／AIはどこまで天気を当てられる？ 気象予報の仕組みとAIの盲点",
@@ -17,17 +17,17 @@
       "published": "2026-12-21T13:07:09+00:00"
     }
   ],
-  "reusedLives": false,
+  "reusedLives": true,
   "articles": [
     {
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
       "source": "AWS",
       "major": true,
       "official": true,
       "topic": "大手テック",
       "reason": "大手テック企業の最新動向を確認する枠。",
-      "published": "2026-12-22T23:26:22+00:00"
+      "published": "2026-12-24T01:38:04+00:00"
     }
   ]
 }
