@@ -5409,3 +5409,9 @@ h3 {
   .sample-item p { font-size: .82rem; line-height: 1.5; }
   .sample-contact { padding: 3rem 1.25rem; }
 }
+.site-header a[href="articles.html"],
+.site-header a[href="articles.html?article_entry=home_button"],
+p a[href="articles.html"] {
+  display: none !important;
+}
+

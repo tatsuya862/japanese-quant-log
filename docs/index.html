@@ -29,7 +29,6 @@
     </button>
     <nav>
       <a href="#hero">Home</a>
-      <a href="articles.html">Articles</a>
       <a href="#apps">Samples</a>
       <a href="service.html">Services</a>
       <a href="philosophy.html">About</a>
@@ -44,11 +43,6 @@
   </header>
 
   <main>
-    <div class="home-free-article">
-      <a class="home-free-article-link" id="home-free-article-link" href="articles.html?article_entry=home_button">無料記事はこちら</a>
-      <span class="home-free-article-note">12/25まで一般公開　12/26以降は困り事をメールで送った方限定</span>
-    </div>
-
     <section class="brand-hero" id="hero" aria-label="Quant Logの考え方">
       <video class="brand-hero-video" autoplay muted loop playsinline preload="auto" poster="assets/wine-site-screenshot.png" aria-hidden="true">
         <source src="assets/quant-log-hero-meteor.mp4" type="video/mp4">
@@ -159,44 +153,6 @@
     </p>
     <p class="footer-copyright">©2026 Quant Log by Tatsuya</p>
   </footer>
-  <script>
-    (() => {
-      const articleLink = document.getElementById("home-free-article-link");
-      let viewed = false;
-      let clicked = false;
-      let observer;
-
-      const recordView = () => {
-        if (viewed) return;
-        viewed = true;
-        observer?.disconnect();
-        window.gtag?.("event", "free_article_button_view");
-      };
-      const recordClick = () => {
-        if (clicked) return;
-        recordView();
-        clicked = true;
-        window.gtag?.("event", "free_article_button_click", { link_url: articleLink.href });
-      };
-
-      articleLink.addEventListener("click", recordClick);
-      articleLink.addEventListener("auxclick", (event) => {
-        if (event.button === 1) recordClick();
-      });
-
-      if (!("IntersectionObserver" in window)) return;
-      observer = new IntersectionObserver(([entry]) => {
-        if (!document.hidden && entry.intersectionRatio >= 0.5) recordView();
-      }, { threshold: 0.5 });
-      const observeWhenVisible = () => {
-        if (document.hidden || viewed) return;
-        observer.unobserve(articleLink);
-        observer.observe(articleLink);
-      };
-      document.addEventListener("visibilitychange", observeWhenVisible);
-      observeWhenVisible();
-    })();
-  </script>
   <script src="membership.js?v=20261202-contact-direct"></script>
   <script>
     const track = document.querySelector(".service-hero-track");
