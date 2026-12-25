@@ -1,33 +1,63 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "lives": [
     {
-      "title": "【失敗ライブ回】調査方法変更に伴い、内容にまとまりがない回です／AIはどこまで天気を当てられる？ 気象予報の仕組みとAIの盲点",
+      "title": "【40代以下の役員×AI】事業部の9割が使ってもなぜ失敗？国内3社の成功と失敗に学ぶ社内提案",
+      "url": "https://www.youtube.com/watch?v=Y3gSR4kIyoM",
+      "published": "2026-12-24T23:50:44+00:00"
+    },
+    {
+      "title": "【証券・銀行×AI】7時間を5分に短縮した銀行 vs 45人分の人員削減を撤回した銀行｜20〜30代会社員が身につけるべき力",
+      "url": "https://www.youtube.com/watch?v=hpkcKyPeIeI",
+      "published": "2026-12-24T12:51:55+00:00"
+    },
+    {
+      "title": "【失敗ライブ回】内容にまとまりがない回です／AIはどこまで天気を当てられる？ 気象予報の仕組みとAIの盲点",
       "url": "https://www.youtube.com/watch?v=1Am5VvmpsrI",
-      "published": "2026-12-23T00:53:23+00:00"
-    },
-    {
-      "title": "【手取りが変わる?】20代会社員が選挙に行かないと損する理由｜2026年最新「AI×選挙」の裏側／僕らへの使い道の転用",
-      "url": "https://www.youtube.com/watch?v=IEjsSmGqSuY",
-      "published": "2026-12-22T18:37:17+00:00"
-    },
-    {
-      "title": "【AI×株式投資】2ヶ月で＋250万の会社員 vs 資産6割を溶かし掛けた30代。決定的な違いとは？コメントたくさんいただきましたThanks！",
-      "url": "https://www.youtube.com/watch?v=UG6QbVUv6Vw",
-      "published": "2026-12-21T13:07:09+00:00"
+      "published": "2026-12-23T18:01:09+00:00"
     }
   ],
-  "reusedLives": true,
+  "reusedLives": false,
   "articles": [
     {
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
       "source": "AWS",
       "major": true,
       "official": true,
-      "topic": "大手テック",
-      "reason": "大手テック企業の最新動向を確認する枠。",
-      "published": "2026-12-24T01:38:04+00:00"
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-22T19:38:45+00:00"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "major": false,
+      "official": false,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-21T20:29:59+00:00"
+    },
+    {
+      "title": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+      "source": "South China Morning Post",
+      "major": false,
+      "official": false,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-23T09:11:56+00:00"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "major": true,
+      "official": false,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-21T18:05:35+00:00"
     }
   ]
 }
