@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "lives": [
     {
       "title": "【40代以下の役員×AI】事業部の9割が使ってもなぜ失敗？国内3社の成功と失敗に学ぶ社内提案",
@@ -20,16 +20,6 @@
   "reusedLives": false,
   "articles": [
     {
-      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
-      "source": "AWS",
-      "major": true,
-      "official": true,
-      "topic": "仕事の取捨選択",
-      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
-      "published": "2026-12-22T19:38:45+00:00"
-    },
-    {
       "title": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
       "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
       "source": "South China Morning Post",
@@ -38,6 +28,16 @@
       "topic": "仕事の取捨選択",
       "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
       "published": "2026-12-23T09:11:56+00:00"
+    },
+    {
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS",
+      "major": true,
+      "official": true,
+      "topic": "大手テック",
+      "reason": "大手テック企業の最新動向を確認する枠。",
+      "published": "2026-12-24T01:38:04+00:00"
     }
   ]
 }
