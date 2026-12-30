@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>返品伝票の下書き｜操作サンプル</title>
+  <style>
+    :root {
+      --red: #d00000;
+      --ink: #333;
+      --muted: #555;
+      --line: #d4d4d4;
+      font: 16px/1.65 "游明朝", YuMincho, "Hiragino Mincho ProN", "MS PMincho", serif;
+      color: var(--ink);
+      background: #f5f5f5;
+    }
+    * { box-sizing: border-box; }
+    body, h1, h2, p, dl, dd { margin: 0; }
+    header { background: white; border-top: 5px solid var(--red); border-bottom: 1px solid var(--line); }
+    header div, main { width: min(960px, 92%); margin: auto; }
+    header div { display: flex; align-items: center; gap: 14px; padding: 18px 0; }
+    h1 { font-size: clamp(1.25rem, 4vw, 1.75rem); line-height: 1.45; }
+    .tag { color: var(--red); border: 1px solid; font-size: .82rem; padding: 2px 8px; white-space: nowrap; }
+    main { padding: 24px 0; }
+    .intro { color: var(--muted); font-size: .94rem; margin-bottom: 18px; }
+    .layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+    section { background: white; padding: clamp(16px, 3vw, 26px); border: 1px solid var(--line); }
+    h2 { font-size: 1.18rem; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--red); }
+    h2 span { display: block; color: var(--red); font: bold .76rem/1.5 "Times New Roman", serif; letter-spacing: .1em; }
+    label { display: block; font-weight: bold; margin-top: 16px; }
+    input, select, textarea, button { font: inherit; color: inherit; border-radius: 2px; }
+    textarea, input, select { border: 1px solid #aaa; padding: 9px 10px; width: 100%; background: white; min-height: 46px; }
+    textarea { resize: vertical; line-height: 1.55; }
+    .help, .note { font-size: .87rem; color: var(--muted); }
+    .help { margin: 5px 0 8px; }
+    .note { margin-top: 16px; }
+    button { cursor: pointer; padding: 8px 12px; min-height: 44px; font-weight: bold; border: 1px solid #aaa; background: white; }
+    button:hover { background: #eee; }
+    button:disabled { cursor: default; color: #666; background: #eee; border-color: #ddd; }
+    :focus-visible { outline: 3px solid #333; outline-offset: 2px; }
+    .fields { display: grid; grid-template-columns: 1fr 1.5fr; gap: 12px; }
+    .fields > div { min-width: 0; }
+    .row { display: grid; grid-template-columns: 5em minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    dt { font-size: .91rem; color: var(--muted); }
+    dd { overflow-wrap: anywhere; font-weight: bold; }
+    .row button { padding: 6px 9px; font-size: .88rem; }
+    #all { margin-top: 20px; width: 100%; font-size: 1.05rem; background: var(--red); color: white; border: 0; min-height: 50px; }
+    #all:hover { background: #ae0000; }
+    #all:disabled { background: #e7e7e7; color: #555; }
+    #message { margin-top: 10px; font-size: .92rem; color: var(--muted); }
+    #error { color: #b00000; font-size: .9rem; }
+    #manual { margin-top: 8px; }
+    @media (max-width: 740px) {
+      .layout { grid-template-columns: 1fr; gap: 14px; }
+      main { padding: 16px 0; }
+      header div { gap: 10px; padding: 14px 0; }
+      .row { grid-template-columns: 4.6em minmax(0, 1fr) auto; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <header><div><h1>返品伝票の下書き</h1><span class="tag">サンプル</span></div></header>
+  <main>
+    <p class="intro">納品情報を一度貼り付けて、返品数と理由を入力。伝票に必要な項目だけをコピーできます。</p>
+    <div class="layout">
+      <section aria-labelledby="entry">
+        <h2 id="entry"><span>INPUT</span>納品情報と返品内容</h2>
+        <label for="delivery">納品情報</label>
+        <p class="help" id="format">取引先・納品番号・品番の順に、1行ずつ貼り付けてください。</p>
+        <textarea id="delivery" rows="3" spellcheck="false" aria-describedby="format error">取引先：取引先001
+納品番号：D-1025
+品番：A-240</textarea>
+        <p id="error" role="status"></p>
+        <div class="fields">
+          <div>
+            <label for="quantity">返品数量（個）</label>
+            <input id="quantity" inputmode="numeric" autocomplete="off" placeholder="例 2" aria-describedby="error">
+          </div>
+          <div>
+            <label for="reason">返品理由</label>
+            <select id="reason">
+              <option value="">選択してください</option>
+              <option>品番違い</option>
+              <option>数量違い</option>
+              <option>破損</option>
+              <option>その他</option>
+            </select>
+          </div>
+        </div>
+        <div id="detail" hidden>
+          <label for="other">理由を入力</label>
+          <input id="other" maxlength="120" autocomplete="off">
+        </div>
+        <p class="note">架空のデータでお試しください。入力内容はこの画面でのみ処理します。</p>
+      </section>
+      <section aria-labelledby="preview">
+        <h2 id="preview"><span>RETURN SLIP</span>返品伝票の下書き</h2>
+        <dl id="rows">
+          <div class="row"><dt>取引先</dt><dd></dd><button type="button">コピー</button></div>
+          <div class="row"><dt>納品番号</dt><dd></dd><button type="button">コピー</button></div>
+          <div class="row"><dt>品番</dt><dd></dd><button type="button">コピー</button></div>
+          <div class="row"><dt>返品数量</dt><dd></dd><button type="button">コピー</button></div>
+          <div class="row"><dt>返品理由</dt><dd></dd><button type="button">コピー</button></div>
+        </dl>
+        <button id="all" type="button" disabled>全文をコピー</button>
+        <p id="message" role="status"></p>
+        <textarea id="manual" aria-label="手動コピー用のテキスト" rows="5" readonly hidden></textarea>
+      </section>
+    </div>
+  </main>
+  <script>
+    const field = id => document.getElementById(id);
+    const rows = Array.from(document.querySelectorAll('.row'));
+    const labels = rows.map(row => row.querySelector('dt').textContent);
+    const values = [];
+
+    function readDelivery() {
+      const lines = field('delivery').value.split(/\r?\n/).map(line => line.trim()).filter(Boolean);
+      if (lines.length !== 3) return [];
+      return lines.map((line, index) => {
+        const match = line.match(/^(取引先|納品番号|品番)\s*[:：]\s*(.*)$/);
+        if (!match) return line;
+        return match[1] === labels[index] ? match[2].trim() : '';
+      });
+    }
+
+    function update() {
+      const delivery = readDelivery();
+      const valid = delivery.length === 3 && delivery.every(Boolean);
+      const quantity = field('quantity').value.trim().replace(/[０-９]/g, digit =>
+        String.fromCharCode(digit.charCodeAt(0) - 0xfee0));
+      const count = /^\d+$/.test(quantity) && Number.isSafeInteger(Number(quantity)) && Number(quantity) > 0
+        ? String(Number(quantity)) : '';
+      const reason = field('reason').value;
+      field('detail').hidden = reason !== 'その他';
+      field('error').textContent = !valid ? '納品情報を3行で入力し、項目の順番を確認してください。'
+        : quantity && !count ? '返品数量は1以上の整数で入力してください。' : '';
+      values.splice(0, values.length, ...(valid ? delivery : ['', '', '']), count,
+        reason === 'その他' ? field('other').value.trim() : reason);
+      rows.forEach((row, index) => {
+        const value = values[index];
+        row.querySelector('dd').textContent = value ? value + (index === 3 ? '個' : '') : '未入力';
+        row.querySelector('button').disabled = !value;
+      });
+      field('all').disabled = !values.every(Boolean);
+      field('message').textContent = field('all').disabled ? '全項目がそろうと全文をコピーできます。' : '';
+      field('manual').hidden = true;
+      field('manual').value = '';
+    }
+
+    async function copy(text, label) {
+      const manual = field('manual');
+      manual.hidden = true;
+      try {
+        await navigator.clipboard.writeText(text);
+        field('message').textContent = label + 'をコピーしました。';
+      } catch {
+        manual.value = text;
+        manual.hidden = false;
+        manual.focus();
+        manual.select();
+        field('message').textContent = '選択した文字を手動でコピーしてください。';
+      }
+    }
+
+    rows.forEach((row, index) => {
+      const button = row.querySelector('button');
+      button.setAttribute('aria-label', labels[index] + 'をコピー');
+      button.addEventListener('click', () => copy(values[index], labels[index]));
+    });
+    field('all').addEventListener('click', () => {
+      const text = values.map((value, index) => labels[index] + '　' + value + (index === 3 ? '個' : '')).join('\n');
+      copy(text, '全文');
+    });
+    document.querySelector('.layout').addEventListener('input', update);
+    field('reason').addEventListener('change', update);
+    update();
+  </script>
+</body>
+</html>
