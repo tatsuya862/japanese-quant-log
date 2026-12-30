@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "lives": [
     {
       "title": "【40代以下の役員×AI】事業部の9割が使ってもなぜ失敗？国内3社の成功と失敗に学ぶ社内提案",
@@ -17,17 +17,37 @@
       "published": "2026-12-23T18:01:09+00:00"
     }
   ],
-  "reusedLives": true,
+  "reusedLives": false,
   "articles": [
     {
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/",
+      "source": "InfoQ",
+      "major": false,
+      "official": false,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-29T06:03:00+00:00"
+    },
+    {
+      "title": "SCMP Plus’ year in review 2026: artificial intelligence",
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
+      "source": "South China Morning Post",
+      "major": false,
+      "official": false,
+      "topic": "仕事の取捨選択",
+      "reason": "時間をかける仕事と、減らせる仕事を見直す材料。",
+      "published": "2026-12-29T08:00:06+00:00"
+    },
+    {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
       "source": "AWS",
       "major": true,
       "official": true,
       "topic": "大手テック",
       "reason": "大手テック企業の最新動向を確認する枠。",
-      "published": "2026-12-28T18:05:17+00:00"
+      "published": "2026-12-29T16:52:04+00:00"
     }
   ]
 }
