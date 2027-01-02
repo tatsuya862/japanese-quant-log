@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "lives": [
     {
       "title": "【やらないと後悔】半年前は不可能だった転換点_30代会社員が知らないと「圧倒的な差がつく」AI行動ベスト3｜SpaceX無料教材＆最新調査_今年のお礼、雑談あり",
@@ -17,7 +17,7 @@
       "published": "2026-12-24T12:51:55+00:00"
     }
   ],
-  "reusedLives": false,
+  "reusedLives": true,
   "articles": [
     {
       "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
